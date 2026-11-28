@@ -1,5 +1,5 @@
-# 最后更新时间: 2026-11-28 07:55:46
-# 白名单总数: 354
+# 最后更新时间: 2026-11-28 20:45:56
+# 白名单总数: 356
 #########
 #Adaway专用白名单
 #禁止用在拦截黑名单或者Adguard订阅
@@ -212,6 +212,7 @@ guid.tpns.tencent.com
 gw.shouji.360.cn
 h5vv6.video.qq.com
 haohuo.snssdk.com
+hermes.hupu.com
 hot.browser.intl.miui.com
 hot.browser.miui.com
 httpdns.push.oppomobile.com
@@ -284,6 +285,7 @@ pp.myapp.com
 pro.m.jd.com
 puds.ucweb.com
 pv.sohu.com
+px.ucweb.com
 py.qlogo.cn
 py2.qlogo.cn
 qappcenterv*.qq.com
