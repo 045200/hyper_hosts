@@ -1,5 +1,5 @@
-# 最后更新时间: 2026-11-30 22:58:13
-# 规则总数: 16657
+# 最后更新时间: 2026-12-01 14:31:34
+# 规则总数: 16651
 # 项目地址: https://github.com/045200/hyper_hosts
 
 0.0.0.0	0.jump.shinyalto.pro
@@ -462,7 +462,6 @@
 127.0.0.1	account.tingyun.com
 127.0.0.1	account.umeng.com
 127.0.0.1	accounts.doubleclick.net
-0.0.0.0	accruewell.pro
 127.0.0.1	accscdn.m.taobao.com
 0.0.0.0	acd.op.hicloud.com
 0.0.0.0	acd.op.hihonorcloud.com
@@ -4629,6 +4628,7 @@
 0.0.0.0	analytics.concorsicartoonito.it
 0.0.0.0	analytics.console.aws.a2z.com
 0.0.0.0	analytics.corusent.com
+0.0.0.0	analytics.csasecurityapp.com
 0.0.0.0	analytics.data.lloydsbankinggroup.com
 127.0.0.1	analytics.db.miui.com
 0.0.0.0	analytics.digi8.vn
@@ -5357,7 +5357,7 @@
 127.0.0.1	api.im.jpush.cn
 0.0.0.0	api.immomo.com
 0.0.0.0	api.indicative.com
-140.82.112.22	api.individual.githubcopilot.com
+140.82.113.21	api.individual.githubcopilot.com
 0.0.0.0	api.infinario.com
 127.0.0.1	api.inmobi.cn
 127.0.0.1	api.instabug.com
@@ -6363,6 +6363,7 @@
 0.0.0.0	bricks.e.qq.com
 0.0.0.0	bridgeoos.com
 0.0.0.0	bright-yieldenance.pro
+0.0.0.0	brightcapitgate-pro.pages.dev
 0.0.0.0	brightkeepsomery.pro
 0.0.0.0	brightpathora.pro
 0.0.0.0	britwealth.pro
@@ -6560,13 +6561,12 @@
 0.0.0.0	caixin.adsame.com
 0.0.0.0	caixinimg.adsame.com
 0.0.0.0	cal.meizu.com
+0.0.0.0	calabvent-pro.pages.dev
 0.0.0.0	call-ad-network-api.marchex.com
 127.0.0.1	callback.tradplusad.com
 185.199.110.133	camo.githubusercontent.com
 0.0.0.0	campaign.ad-brix.com
 127.0.0.1	campaign.adobe.com
-0.0.0.0	candor-dividholden.pro
-0.0.0.0	candordividholden-uk.pro
 0.0.0.0	canvas-cdn.gdt.qq.com
 127.0.0.1	canvas.gdt.qq.com
 0.0.0.0	capcityadvcom.112.2o7.net
@@ -6800,7 +6800,7 @@
 0.0.0.0	cell8012.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 0.0.0.0	cellfun.mobi
 127.0.0.1	cellinfo.tingyun.com
-140.82.114.22	central.github.com
+140.82.114.21	central.github.com
 0.0.0.0	centralads.simpli.fi
 0.0.0.0	centro.pixel.ad
 0.0.0.0	ceravindo.pro
@@ -7028,7 +7028,6 @@
 0.0.0.0	click2forhz.adsmogo.com
 0.0.0.0	click3forhz.adsmogo.com
 0.0.0.0	click4.chinaliftoff.io
-0.0.0.0	click4.pro
 127.0.0.1	clickc.admaster.com.cn
 0.0.0.0	clickjs.cnzz.com
 0.0.0.0	clickwallads.s3.amazonaws.com
@@ -7242,7 +7241,6 @@
 127.0.0.1	configure.rayjump.com
 127.0.0.1	configv2.unityads.unity3d.com
 127.0.0.1	configv2.unityads.unitychina.cn
-0.0.0.0	confirmation-advanced-reserv538926.com
 0.0.0.0	congnb.analytics.saas-vn.network
 0.0.0.0	connect.247media.ads.link4ads.com
 0.0.0.0	connect.play.aiseet.atianqi.com
@@ -7567,7 +7565,6 @@
 0.0.0.0	delivery05.ad4game.com
 0.0.0.0	delivery06.ad4game.com
 0.0.0.0	deltacoregpt.pro
-0.0.0.0	deltanzio-pro-760.com
 127.0.0.1	demo-developer.tradplusad.com
 127.0.0.1	demo-jmlink.jpush.cn
 0.0.0.0	demo.adsame.com
@@ -7972,7 +7969,7 @@
 127.0.0.1	edu-ad-test-cdn.cdn.bcebos.com
 0.0.0.0	eduardorodrigues.adv.br
 127.0.0.1	education.data.cnzz.com
-140.82.112.21	education.github.com
+140.82.114.21	education.github.com
 0.0.0.0	eedclicks.ero-advertising.com
 0.0.0.0	eee.dada8828.com
 127.0.0.1	ef-dongfeng.tanx.com
@@ -8221,7 +8218,6 @@
 127.0.0.1	finplus.openapi.umeng.com
 0.0.0.0	finterra-tech.pro
 0.0.0.0	finterrabe.pro
-0.0.0.0	finzy7-ad49.sbs
 0.0.0.0	finzy9-ad37.sbs
 0.0.0.0	fioronexo.pro
 0.0.0.0	fireads.online
@@ -8506,17 +8502,17 @@
 0.0.0.0	gimg.baidu.com
 127.0.0.1	gini.snssdk.com
 20.205.243.166	gist.github.com
-16.15.212.154	github-cloud.s3.amazonaws.com
-16.15.239.193	github-com.s3.amazonaws.com
-54.231.164.122	github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.183.218	github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.212.245	github-production-user-asset-6210df.s3.amazonaws.com
+52.216.208.146	github-cloud.s3.amazonaws.com
+16.15.238.189	github-com.s3.amazonaws.com
+52.217.113.106	github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.213.103	github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.252.61	github-production-user-asset-6210df.s3.amazonaws.com
 192.0.66.2	github.blog
 20.27.177.113	github.com
 140.82.112.18	github.community
 20.43.185.14	github.dev
 185.199.110.154	github.githubassets.com
-140.248.129.194	github.global.ssl.fastly.net
+146.75.45.194	github.global.ssl.fastly.net
 185.199.110.133	github.io
 185.199.110.133	github.map.fastly.net
 185.199.110.153	githubstatus.com
@@ -8756,7 +8752,6 @@
 127.0.0.1	hk-vid-events.taboola.com
 0.0.0.0	hk.adserver.yahoo.com
 127.0.0.1	hk.napi.ucweb.com
-0.0.0.0	hl1n.pro
 0.0.0.0	hlnreport365.pro
 0.0.0.0	hlog.bigda.com
 0.0.0.0	hlrcv.stage.adobe.com
@@ -10910,7 +10905,6 @@
 0.0.0.0	owads.audioadx.com
 0.0.0.0	owl.proadscdn.com
 0.0.0.0	ox-d.hypeads.org
-0.0.0.0	oxvurilzsoftware-pro.pages.dev
 0.0.0.0	ozarixtrade5pro.com
 127.0.0.1	p-fastdfs.jpush.cn
 127.0.0.1	p-l.play.aiseet.atianqi.com
@@ -13653,13 +13647,13 @@
 127.0.0.1	tetrack.qq.com
 0.0.0.0	tex.ero-advertising.com
 0.0.0.0	text-link-ads.com
-0.0.0.0	textads.biz
 0.0.0.0	textads.madisonavenue.com
 0.0.0.0	textads.sexmoney.com
 0.0.0.0	textlink.simba.taobao.com
 127.0.0.1	tf.360.cn
 127.0.0.1	tgw-masdk.3g.qq.com
 127.0.0.1	tgw-sasdk.3g.qq.com
+0.0.0.0	thalvoxboost-click.pages.dev
 0.0.0.0	theadsparks.com
 0.0.0.0	theadvertiser.us.intellitxt.com
 127.0.0.1	thind.unityads.unity3d.com
@@ -13992,6 +13986,7 @@
 0.0.0.0	trk.superads.cn
 0.0.0.0	trkprod.upst86.com
 0.0.0.0	trourted.pro
+0.0.0.0	truly1-ad63.cfd
 0.0.0.0	trusteangpt-ch.pro
 127.0.0.1	truth.qchannel01.cn
 127.0.0.1	truth.qchannel03.cn
@@ -14080,6 +14075,7 @@
 0.0.0.0	ua-myfitnesspal.adsbynimbus.com
 127.0.0.1	ua.supersonicads.com
 0.0.0.0	uac.advertising.com
+0.0.0.0	uads.cc
 0.0.0.0	uapi-ads.vivo.com.cn
 127.0.0.1	uapi.ads.heytapmobi.com
 0.0.0.0	uapi.ads.oppomobile.com
@@ -14852,7 +14848,7 @@
 0.0.0.0	vs9.gzcm.u3.ucweb.com
 0.0.0.0	vs9.gzct.u3.ucweb.com
 0.0.0.0	vs9.gzcu.u3.ucweb.com
-150.171.110.105	vscode.dev
+150.171.110.101	vscode.dev
 0.0.0.0	vscore.pro
 0.0.0.0	vserv.mobi
 127.0.0.1	vshi.tc.qq.com
@@ -15243,7 +15239,6 @@
 0.0.0.0	www.a2uu36g43l.download
 0.0.0.0	www.aata.ero-advertising.com
 0.0.0.0	www.accidentadvicehelpline.co.uk
-0.0.0.0	www.accruewell.pro
 0.0.0.0	www.acspaces.ero-advertising.com
 0.0.0.0	www.acunai-tr.pro
 0.0.0.0	www.ad-center.com
@@ -15507,6 +15502,7 @@
 127.0.0.1	www.branch.io
 0.0.0.0	www.breakingless.pro
 0.0.0.0	www.bright-yieldenance.pro
+0.0.0.0	www.brightcapitgate-pro.pages.dev
 0.0.0.0	www.brightkeepsomery.pro
 0.0.0.0	www.brightpathora.pro
 0.0.0.0	www.brightstardv.pro
@@ -15521,8 +15517,7 @@
 0.0.0.0	www.buylike.pro
 0.0.0.0	www.bybymey.pro
 0.0.0.0	www.cadvision.com
-0.0.0.0	www.candor-dividholden.pro
-0.0.0.0	www.candordividholden-uk.pro
+0.0.0.0	www.calabvent-pro.pages.dev
 0.0.0.0	www.cash4downloads.com
 0.0.0.0	www.cata.ero-advertising.com
 0.0.0.0	www.cbcless.pro
@@ -15557,7 +15552,6 @@
 127.0.0.1	www.cnzz.com
 0.0.0.0	www.codeads.com
 0.0.0.0	www.coin-ad.com
-0.0.0.0	www.confirmation-advanced-reserv538926.com
 0.0.0.0	www.contextuads.com
 0.0.0.0	www.cool-downloads.com
 0.0.0.0	www.cool-downloads.net
@@ -15595,7 +15589,6 @@
 0.0.0.0	www.dctrk.datedeskads.com
 0.0.0.0	www.deft-thriftovane.pro
 0.0.0.0	www.deltacoregpt.pro
-0.0.0.0	www.deltanzio-pro-760.com
 0.0.0.0	www.deta.ero-advertising.com
 0.0.0.0	www.devout-check-pass.base44.app
 0.0.0.0	www.dewcoreaj.pro
@@ -15683,7 +15676,6 @@
 0.0.0.0	www.finetorexsystem.pro
 0.0.0.0	www.finterra-tech.pro
 0.0.0.0	www.finterrabe.pro
-0.0.0.0	www.finzy7-ad49.sbs
 0.0.0.0	www.finzy9-ad37.sbs
 0.0.0.0	www.fioronexo.pro
 0.0.0.0	www.fireads.online
@@ -15761,7 +15753,6 @@
 0.0.0.0	www.helmvoradvisors.store
 0.0.0.0	www.hightrafficads.com
 0.0.0.0	www.hit-counter-download.com
-0.0.0.0	www.hl1n.pro
 0.0.0.0	www.hlnreport365.pro
 0.0.0.0	www.hodnotmarrecenze.pro
 0.0.0.0	www.homecoveika.pro
@@ -15965,7 +15956,6 @@
 0.0.0.0	www.osharesinvest-ca.pro
 0.0.0.0	www.osharesinvest.pro
 0.0.0.0	www.ouroxiatrade.pro
-0.0.0.0	www.oxvurilzsoftware-pro.pages.dev
 0.0.0.0	www.ozarixtrade5pro.com
 0.0.0.0	www.pagepeel.ero-advertising.com
 0.0.0.0	www.pahygui.pro
@@ -16183,6 +16173,7 @@
 0.0.0.0	www.tex.ero-advertising.com
 0.0.0.0	www.text-link-ads.com
 0.0.0.0	www.textlinkads.com
+0.0.0.0	www.thalvoxboost-click.pages.dev
 0.0.0.0	www.thriftidom-uk.pro
 0.0.0.0	www.thriftivery.pro
 0.0.0.0	www.thumb.ero-advertising.com
@@ -16215,6 +16206,7 @@
 0.0.0.0	www.tripadvisor.approved-4797-vacations.online
 0.0.0.0	www.trourted.pro
 0.0.0.0	www.trueshelterju.pro
+0.0.0.0	www.truly1-ad63.cfd
 0.0.0.0	www.trusteangpt-ch.pro
 0.0.0.0	www.ttnet.yandex.com.tr
 0.0.0.0	www.turbonpregon.pro
@@ -16331,6 +16323,7 @@
 0.0.0.0	www.zhadstufa.shop
 0.0.0.0	www.zisdkb.naim-sounds.com
 0.0.0.0	www.zisdkb.stapleclassics.com
+0.0.0.0	www.zondagpt-click.pages.dev
 0.0.0.0	www.zoposai.pro
 0.0.0.0	www.zuhatyylyfy.pro
 0.0.0.0	www.zww.ero-advertising.com
@@ -16630,6 +16623,7 @@
 127.0.0.1	zlink.toutiao.com
 127.0.0.1	zlsdk.1rtb.net
 127.0.0.1	znsv.baidu.com
+0.0.0.0	zondagpt-click.pages.dev
 0.0.0.0	zoposai.pro
 0.0.0.0	zs1.cnzz.com
 127.0.0.1	zs10.cnzz.com
