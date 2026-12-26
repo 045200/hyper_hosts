@@ -1,8 +1,8 @@
 # Host 10007
 # 主页: https://github.com/lingeringsound/10007_auto
 # 中文主页: https://www.gitlink.org.cn/keytoolazy/10007_auto
-# 更新日期: 2026-12-26 12:59:35
-# 规则数量: 14276
+# 更新日期: 2026-12-27 02:40:22
+# 规则数量: 14038
 
 #广告奖励
 Domain, adsmind.gdtimg.com
@@ -325,9 +325,7 @@ Domain, 30ads.com
 Domain, 30avapro.pro
 Domain, 30gtest.bj2cu.u3.ucweb.com
 Domain, 31gtest.bj2cu.u3.ucweb.com
-Domain, 360-g.cn
 Domain, 360.anatic.net
-Domain, 360.cn
 Domain, 360.munion.mediav.com
 Domain, 360ads.com
 Domain, 360dianjing.agrantsem.com
@@ -431,7 +429,6 @@ Domain, 8gtest.bj2cu.u3.ucweb.com
 Domain, 8le8le.com
 Domain, 8live.mobi
 Domain, 9.jump.shinyalto.pro
-Domain, 91.isafe.pro
 Domain, 9308935.com
 Domain, 9aad7115.amy.gs
 Domain, 9ata.ero-advertising.com
@@ -461,7 +458,6 @@ Domain, a.baidu.com
 Domain, a.bf-ad.net
 Domain, a.cnzz.com
 Domain, a.cookpad-ads.com
-Domain, a.exosrv.com
 Domain, a.global.msads.net
 Domain, a.lubiao.com
 Domain, a.mobile.toboads.com
@@ -509,14 +505,12 @@ Domain, abc-ads.com
 Domain, aboutads.quantcast.com
 Domain, abroad-ad.kingsoft-office-service.com
 Domain, abroadsuicidaleliminated.com
-Domain, abrts.pro
 Domain, abtest-ch.snssdk.com
 Domain, ac.mmstat.com
 Domain, ac1.cloud.net.cn
 Domain, ac1.dcloud.net.cn
 Domain, ac2.dcloud.net.cn
 Domain, ac3.msn.com
-Domain, acadiannaturecruises.mobi
 Domain, acads.net
 Domain, acceptable.a-ads.com
 Domain, accidentadvicehelpline.co.uk
@@ -531,15 +525,11 @@ Domain, aclickads.com
 Domain, acookie.alimama.com
 Domain, acspaces.ero-advertising.com
 Domain, act.commercial.shouji.360.cn
-Domain, activate-sea.adobe.com
-Domain, activate-sjc0.adobe.com
-Domain, activate.adobe.com
 Domain, actsdk.idreamsky.com
 Domain, acuityads.com
 Domain, acunai-tr.pro
 Domain, acutopatrimanza.pro
 Domain, ad-411.com
-Domain, ad-a.juicyad.com
 Domain, ad-ace.doubleclick.net
 Domain, ad-admin.vnay.vn
 Domain, ad-alp.net
@@ -584,7 +574,6 @@ Domain, ad-extra.kajicam.com
 Domain, ad-feed.com
 Domain, ad-feeds.com
 Domain, ad-flow.com
-Domain, ad-formats.advertising.aol.com
 Domain, ad-g.doubleclick.net
 Domain, ad-gbn.com
 Domain, ad-generator.net
@@ -689,34 +678,27 @@ Domain, ad.adfurikun.jp
 Domain, ad.adhouyi.cn
 Domain, ad.adition.de
 Domain, ad.adition.net
-Domain, ad.adk2x.com
 Domain, ad.admitad.com
 Domain, ad.adnet.de
 Domain, ad.adnetwork.com.br
 Domain, ad.adnetwork.net
 Domain, ad.adnow.com
-Domain, ad.adnxs.com
 Domain, ad.adorika.com
 Domain, ad.adpon.jp
 Domain, ad.adresult.jp
 Domain, ad.adriver.ru
 Domain, ad.adsmart.net
-Domain, ad.adsniper.ru
-Domain, ad.adsrvmedia.adk2x.com
 Domain, ad.adsrvr.cn
 Domain, ad.adsrvr.cn.com
 Domain, ad.adsrvr.com
 Domain, ad.adsrvr.org
-Domain, ad.adstract.adk2x.com
 Domain, ad.adtegrity.net
 Domain, ad.adtoma.com
-Domain, ad.adultfriendfinder.com
 Domain, ad.aduserver.com
 Domain, ad.adverticum.net
 Domain, ad.advertstream.com
 Domain, ad.advst.cp33.ott.cibntv.net
 Domain, ad.adwo.com
-Domain, ad.adx.adnxs.com
 Domain, ad.adxcore.com
 Domain, ad.ae.doubleclick.net
 Domain, ad.afy11.net
@@ -757,7 +739,6 @@ Domain, ad.beihai365.com
 Domain, ad.beritasatumedia.com
 Domain, ad.beta.madserving.com
 Domain, ad.bg.doubleclick.net
-Domain, ad.birdmedia.com
 Domain, ad.bitmedia.io
 Domain, ad.bizo.com
 Domain, ad.bloggerads.net
@@ -782,7 +763,6 @@ Domain, ad.cibleclick.com
 Domain, ad.cl.doubleclick.net
 Domain, ad.clickotmedia.com
 Domain, ad.cn.doubleclick.net
-Domain, ad.contentabc.com
 Domain, ad.cooks.com
 Domain, ad.cosp.jp
 Domain, ad.cq-andc.jp
@@ -826,7 +806,6 @@ Domain, ad.ekonomikticaret.com
 Domain, ad.eplayer.is
 Domain, ad.epochtimes.com
 Domain, ad.eporner.com
-Domain, ad.ero-advertising.com
 Domain, ad.es.doubleclick.net
 Domain, ad.ettoday.net
 Domain, ad.eurosport.com
@@ -1168,7 +1147,6 @@ Domain, ad1.bannerbank.ru
 Domain, ad1.banners.ero-advertising.com
 Domain, ad1.bigmir.net
 Domain, ad1.checkm8.com
-Domain, ad1.contentabc.com
 Domain, ad1.doublepimp.com
 Domain, ad1.emediate.dk
 Domain, ad1.emule-project.org
@@ -1219,7 +1197,6 @@ Domain, ad16digital.checkm8.com
 Domain, ad17.checkm8.com
 Domain, ad17.focalink.com
 Domain, ad17digital.checkm8.com
-Domain, ad18.biz
 Domain, ad18.checkm8.com
 Domain, ad18.focalink.com
 Domain, ad18digital.checkm8.com
@@ -1240,7 +1217,6 @@ Domain, ad2.bloggerads.net
 Domain, ad2.candy-network.com
 Domain, ad2.cdns.turn.com
 Domain, ad2.checkm8.com
-Domain, ad2.contentabc.com
 Domain, ad2.cooks.com
 Domain, ad2.doubleclick.net
 Domain, ad2.doublepimp.com
@@ -1298,7 +1274,6 @@ Domain, ad3.apx.appier.net
 Domain, ad3.bannerbank.ru
 Domain, ad3.banners.ero-advertising.com
 Domain, ad3.checkm8.com
-Domain, ad3.contentabc.com
 Domain, ad3.depositfiles.com
 Domain, ad3.eu
 Domain, ad3.fpa.ero-advertising.com
@@ -1339,7 +1314,6 @@ Domain, ad4.banners.ero-advertising.com
 Domain, ad4.bigmir.net
 Domain, ad4.candy-network.com
 Domain, ad4.checkm8.com
-Domain, ad4.contentabc.com
 Domain, ad4.gueb.com
 Domain, ad4.i2i.jp
 Domain, ad4.layerads.ero-advertising.com
@@ -1380,7 +1354,6 @@ Domain, ad5.bannerbank.ru
 Domain, ad5.banners.ero-advertising.com
 Domain, ad5.bigmir.net
 Domain, ad5.checkm8.com
-Domain, ad5.contentabc.com
 Domain, ad5.fpa.ero-advertising.com
 Domain, ad5.lbn.ru
 Domain, ad5.speedbit.com
@@ -1391,7 +1364,6 @@ Domain, ad6.bannerbank.ru
 Domain, ad6.banners.ero-advertising.com
 Domain, ad6.bigmir.net
 Domain, ad6.checkm8.com
-Domain, ad6.contentabc.com
 Domain, ad6.horvitznewspapers.net
 Domain, ad6.speedbit.com
 Domain, ad6digital.checkm8.com
@@ -1402,7 +1374,6 @@ Domain, ad7.banners.ero-advertising.com
 Domain, ad7.bigmir.net
 Domain, ad7.biz
 Domain, ad7.checkm8.com
-Domain, ad7.contentabc.com
 Domain, ad7.gueb.com
 Domain, ad7.leadboltads.net
 Domain, ad7.literotica.com
@@ -1414,12 +1385,10 @@ Domain, ad8.api.ero-advertising.com
 Domain, ad8.bannerbank.ru
 Domain, ad8.banners.ero-advertising.com
 Domain, ad8.checkm8.com
-Domain, ad8.contentabc.com
 Domain, ad8.speedbit.com
 Domain, ad8digital.checkm8.com
 Domain, ad9.bannerbank.ru
 Domain, ad9.checkm8.com
-Domain, ad9.contentabc.com
 Domain, ad9.speedbit.com
 Domain, ad9digital.checkm8.com
 Domain, ada.baidu.com
@@ -1591,7 +1560,6 @@ Domain, adnewnc.app.autohome.com.cn
 Domain, adnxs-simple.com
 Domain, adnxs.revsci.net
 Domain, ado.pro-market.net
-Domain, adobe-dns.adobe.com
 Domain, adobe-flashplayer.com
 Domain, adobe-sync.dotomi.com
 Domain, adobe.112.2o7.net
@@ -1738,16 +1706,13 @@ Domain, ads.adhsm.adhese.com
 Domain, ads.adinall.com
 Domain, ads.adiply.com
 Domain, ads.adk2.com
-Domain, ads.adk2x.com
 Domain, ads.admarvel.com
 Domain, ads.admatrix.vn
 Domain, ads.admaximize.com
 Domain, ads.administrator.de
 Domain, ads.adnet.am
-Domain, ads.adnxs.com
 Domain, ads.adone.com
 Domain, ads.adred.de
-Domain, ads.adriver.ru
 Domain, ads.adroar.com
 Domain, ads.adroi.com.cn
 Domain, ads.ads.netlog.com
@@ -1755,14 +1720,11 @@ Domain, ads.adsag.com
 Domain, ads.adsbookie.com
 Domain, ads.adshareware.net
 Domain, ads.adsinimages.com
-Domain, ads.adsniper.ru
-Domain, ads.adsnxs.com
 Domain, ads.adsonar.com
 Domain, ads.adsready.com
 Domain, ads.adsrvmedia.com
 Domain, ads.adsrvmedia.net
 Domain, ads.adstream.com.ro
-Domain, ads.adsymptotic.com
 Domain, ads.adtegrity.net
 Domain, ads.adtheorent.com
 Domain, ads.adthrive.com
@@ -1776,7 +1738,6 @@ Domain, ads.advertise.net
 Domain, ads.advertisespace.com
 Domain, ads.adviad.com
 Domain, ads.adworldnetwork.com
-Domain, ads.adxadserv.com
 Domain, ads.adxpansion.com
 Domain, ads.adxpose.com
 Domain, ads.aerserv.com
@@ -1838,7 +1799,6 @@ Domain, ads.autotrader.com
 Domain, ads.avazu.net
 Domain, ads.avct.cloud
 Domain, ads.avocarrot.com
-Domain, ads.avocet.io
 Domain, ads.aws.fwmrm.net
 Domain, ads.aws.viber.com
 Domain, ads.ayads.co
@@ -1877,7 +1837,6 @@ Domain, ads.bigfoot.com
 Domain, ads.biggerboat.com
 Domain, ads.bigrebelads.com
 Domain, ads.bing.com
-Domain, ads.birdmedia.com
 Domain, ads.biscom.net
 Domain, ads.bittorrent.com
 Domain, ads.bizhut.com
@@ -1913,7 +1872,6 @@ Domain, ads.bridgebase.com
 Domain, ads.bridgetrack.com
 Domain, ads.bridgetrack.com.edgesuite.net
 Domain, ads.bsplayer.com
-Domain, ads.bstlnk.com
 Domain, ads.bulldogcpi.com
 Domain, ads.burgasinfo.com
 Domain, ads.buscape.com.br
@@ -1966,7 +1924,6 @@ Domain, ads.chumcity.com
 Domain, ads.cinemaden.com
 Domain, ads.cineville.nl
 Domain, ads.citymagazine.si
-Domain, ads.ck101.com
 Domain, ads.clasificadox.com
 Domain, ads.cleveland.com
 Domain, ads.clickability.com
@@ -2449,7 +2406,6 @@ Domain, ads.oneway.mobi
 Domain, ads.online.ie
 Domain, ads.onvertise.com
 Domain, ads.opensubtitles.org
-Domain, ads.openx.net
 Domain, ads.oppomobile.com
 Domain, ads.optusnet.com.au
 Domain, ads.oregonlive.com
@@ -2611,7 +2567,6 @@ Domain, ads.simtel.com
 Domain, ads.simtel.net
 Domain, ads.sina.com
 Domain, ads.singlescash.com
-Domain, ads.sitemaji.com
 Domain, ads.sjon.info
 Domain, ads.skinected.com
 Domain, ads.skupe.net
@@ -2635,7 +2590,6 @@ Domain, ads.sonital.com
 Domain, ads.sonobi.com
 Domain, ads.soweb.gr
 Domain, ads.space.com
-Domain, ads.spacenine.biz
 Domain, ads.speakol.com
 Domain, ads.specificclick.com
 Domain, ads.specificmedia.com
@@ -2903,7 +2857,6 @@ Domain, ads1.admedia.ro
 Domain, ads1.advance.net
 Domain, ads1.ami-admin.com
 Domain, ads1.careerbuilder.vn
-Domain, ads1.contentabc.com
 Domain, ads1.destructoid.com
 Domain, ads1.ero-advertising.com
 Domain, ads1.erotism.com
@@ -3152,7 +3105,6 @@ Domain, ads3-normal.zijieapi.com
 Domain, ads3.advance.net
 Domain, ads3.adviad.com
 Domain, ads3.blastro.com
-Domain, ads3.contentabc.com
 Domain, ads3.eqads.com
 Domain, ads3.fingersoft.net
 Domain, ads3.freebannertrade.com
@@ -3192,7 +3144,6 @@ Domain, ads4-normal.zijieapi.com
 Domain, ads4.advance.net
 Domain, ads4.adviad.com
 Domain, ads4.console.adtarget.com.tr
-Domain, ads4.contentabc.com
 Domain, ads4.gamecity.net
 Domain, ads4.realcities.com
 Domain, ads4.speedbit.com
@@ -3217,7 +3168,6 @@ Domain, ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net
 Domain, ads5-normal.zijieapi.com
 Domain, ads5.advance.net
 Domain, ads5.console.adtarget.com.tr
-Domain, ads5.contentabc.com
 Domain, ads5.fxdepo.com
 Domain, ads5.speedbit.com
 Domain, ads5.thangto.one
@@ -3235,7 +3185,6 @@ Domain, ads6-normal-lf.zijieapi.com
 Domain, ads6-normal-lq.zijieapi.com
 Domain, ads6-normal.zijieapi.com
 Domain, ads6.advance.net
-Domain, ads6.contentabc.com
 Domain, ads6.gamecity.net
 Domain, ads6.speedbit.com
 Domain, ads7-normal-hl.zijieapi.com
@@ -3244,7 +3193,6 @@ Domain, ads7-normal-lq.zijieapi.com
 Domain, ads7-normal.zijieapi.com
 Domain, ads7.advance.net
 Domain, ads7.console.adtarget.com.tr
-Domain, ads7.contentabc.com
 Domain, ads7.gamecity.net
 Domain, ads7.speedbit.com
 Domain, ads8-normal-hl.zijieapi.com
@@ -3253,7 +3201,6 @@ Domain, ads8-normal-lq.zijieapi.com
 Domain, ads8-normal.zijieapi.com
 Domain, ads8.com
 Domain, ads8.console.adtarget.com.tr
-Domain, ads8.contentabc.com
 Domain, ads8.fpt.vn
 Domain, ads8.speedbit.com
 Domain, ads80.com
@@ -3261,7 +3208,6 @@ Domain, ads9-normal-hl.zijieapi.com
 Domain, ads9-normal-lf.zijieapi.com
 Domain, ads9-normal-lq.zijieapi.com
 Domain, ads9-normal.zijieapi.com
-Domain, ads9.contentabc.com
 Domain, ads9.speedbit.com
 Domain, adsaccount.appcpi.net
 Domain, adsadmin.corusradionetwork.com
@@ -3650,11 +3596,9 @@ Domain, adservingfront.com
 Domain, adservone.com
 Domain, adservrs.com
 Domain, adservrs.com.edgekey.net
-Domain, adsexpert.net
 Domain, adsfac.eu
 Domain, adsfac.net
 Domain, adsfac.us
-Domain, adsfactor.net
 Domain, adsfeed3.brabys.co.za
 Domain, adsfile.bssdlbig.kugou.com
 Domain, adsfile.qq.com
@@ -3911,7 +3855,6 @@ Domain, adv.consadbg.com
 Domain, adv.dontcrack.com
 Domain, adv.drtuber.com
 Domain, adv.elaana.com
-Domain, adv.ettoday.net
 Domain, adv.fjtv.net
 Domain, adv.freeonline.it
 Domain, adv.freepornvs.com
@@ -3966,7 +3909,6 @@ Domain, adver.pengyou.com
 Domain, adver.qq.com
 Domain, adverpub.com
 Domain, adversal.com
-Domain, adverster.com
 Domain, advert-admin.vnay.vn
 Domain, advert-prod.hyrz.qq.com
 Domain, advert-time.com
@@ -4148,10 +4090,8 @@ Domain, adx-winners-eu-west-1-rtb.adroll.com
 Domain, adx-winners-us-east-1-rtb.adroll.com
 Domain, adx-winners-us-west-2-rtb.adroll.com
 Domain, adx.adform.net
-Domain, adx.adk2x.com
 Domain, adx.admaster.com.cn
 Domain, adx.admicro.vn
-Domain, adx.adnxs.com
 Domain, adx.ads.heytapmobi.com
 Domain, adx.ads.oppomobile.com
 Domain, adx.adtaipo.com
@@ -4163,7 +4103,6 @@ Domain, adx.ants.vn
 Domain, adx.apiok.net
 Domain, adx.appsdk.com.cn
 Domain, adx.baolongan.vn
-Domain, adx.birdmedia.com
 Domain, adx.chinmedia.vn
 Domain, adx.chip.de
 Domain, adx.dable.io
@@ -4246,7 +4185,6 @@ Domain, agency.adsota.com
 Domain, agentchannel.api.duapp.com
 Domain, agn.aty.cp45.ott.cibntv.net
 Domain, agonisurasystem.pro
-Domain, ahacsweuthuh.l.adsco.re
 Domain, ahn.jiankang123.net
 Domain, ahoppycirnuc.pro
 Domain, ai-gpt-traderapp.pro
@@ -4559,7 +4497,6 @@ Domain, analytics.services.kirra.nl
 Domain, analytics.shareaholic.com
 Domain, analytics.shein.co.uk
 Domain, analytics.shein.com
-Domain, analytics.shorte.st
 Domain, analytics.simplyhealth.co.uk
 Domain, analytics.sitewit.com
 Domain, analytics.sixt.cn
@@ -4677,12 +4614,10 @@ Domain, animeadsacademy.pics
 Domain, animeadsflow.pics
 Domain, anners.ero-advertising.com
 Domain, anon.doubleclick.speedera.net
-Domain, anquan.baidu.com
 Domain, antenna-apse.ayads.co
 Domain, antenna-us.ayads.co
 Domain, antenna.ayads.co
 Domain, antispyware.onlinedownloads.org
-Domain, antivirus.baidu.com
 Domain, antyweb.push-ad.com
 Domain, anvestosoftware.pro
 Domain, anycast.adnxs.com
@@ -4794,7 +4729,6 @@ Domain, api-h.outgrow.co
 Domain, api-home.coocaa.ottcn.com
 Domain, api-home.skysrt.com
 Domain, api-htp.beizi.biz
-Domain, api-iam.intercom.io
 Domain, api-internal-dev.oncustomer.asia
 Domain, api-internal.oncustomer.asia
 Domain, api-js.mixpanel.com
@@ -4827,7 +4761,6 @@ Domain, api-verify.flurry.com
 Domain, api-visitor-analytics.intercom.com
 Domain, api.0530hz.cn
 Domain, api.112.2o7.net
-Domain, api.11h5.com
 Domain, api.123bhh.com
 Domain, api.247-inc.net
 Domain, api.33beta.com
@@ -4873,30 +4806,22 @@ Domain, api.adfalcon.com
 Domain, api.adfly.vn
 Domain, api.adfurikun.jp
 Domain, api.adgrowth.jp
-Domain, api.adk2x.com
 Domain, api.adlure.net
 Domain, api.adnet.mob.com
-Domain, api.adnxs.com
 Domain, api.adnz.co
 Domain, api.adrenalads.com
-Domain, api.adriver.ru
 Domain, api.adrtx.net
 Domain, api.ads.tvb.com
 Domain, api.ads.yahoo.com
 Domain, api.ads66.com
 Domain, api.adserver.jvmai.com
 Domain, api.adsnative.com
-Domain, api.adsniper.ru
-Domain, api.adsrvmedia.adk2x.com
-Domain, api.adstract.adk2x.com
 Domain, api.adsymptotic.com
 Domain, api.adthor.com
 Domain, api.adtima.vn
 Domain, api.adtimaserver.vn
 Domain, api.adtrade.com
-Domain, api.adultfriendfinder.com
 Domain, api.adviad.com
-Domain, api.adx.adnxs.com
 Domain, api.adxpand.com
 Domain, api.ae888.com
 Domain, api.ae88827.com
@@ -4911,11 +4836,9 @@ Domain, api.alphonso.tv
 Domain, api.altamob.com
 Domain, api.amplitude.com
 Domain, api.analytics.omgpop.com
-Domain, api.anastasiadate.com
 Domain, api.android.dianru.com
 Domain, api.anti.wauee.com
 Domain, api.anythinktech.com
-Domain, api.api68.com
 Domain, api.app.skysrt.com
 Domain, api.applink.mob.com
 Domain, api.appmetrica.yandex.ru
@@ -4928,12 +4851,10 @@ Domain, api.apptentive.com
 Domain, api.apsalar.com
 Domain, api.areametrics.com
 Domain, api.arity.com
-Domain, api.atas.io
 Domain, api.atdmt.com
 Domain, api.ateam-ad.jp
 Domain, api.attentivemobile.com
 Domain, api.autoads.asia
-Domain, api.avocet.io
 Domain, api.axiatraders.com
 Domain, api.b2c.com
 Domain, api.bachhoa88.com
@@ -4944,7 +4865,6 @@ Domain, api.bec88.com
 Domain, api.bee7.com
 Domain, api.behavioralengine.com
 Domain, api.bigmobileads.com
-Domain, api.birdmedia.com
 Domain, api.bitmango.com
 Domain, api.bizographics.com
 Domain, api.bluecore.com
@@ -4955,7 +4875,6 @@ Domain, api.branch.io
 Domain, api.bridgeoos.com
 Domain, api.britepool.com
 Domain, api.brs.intl.miui.com
-Domain, api.bshare.cn
 Domain, api.btloader.com
 Domain, api.bttrack.com
 Domain, api.bugfender.com
@@ -4986,7 +4905,6 @@ Domain, api.d.xiaomi.com
 Domain, api.dabet.club
 Domain, api.dable.io
 Domain, api.datatrics.com
-Domain, api.dating.com
 Domain, api.decibelinsight.net
 Domain, api.demandbase.com
 Domain, api.developer.xiaomi.com
@@ -5006,7 +4924,6 @@ Domain, api.eqmob.com
 Domain, api.ero-advertising.com
 Domain, api.eu.amplitude.com
 Domain, api.exc.mob.com
-Domain, api.exoclick.com
 Domain, api.ezca.asia
 Domain, api.f8bet5.com
 Domain, api.fc.mob.com
@@ -5059,7 +4976,6 @@ Domain, api.ivymobile.com
 Domain, api.jeeng.com
 Domain, api.jialiangad.com
 Domain, api.jsfc8.cn
-Domain, api.juicyads.com
 Domain, api.kaffnet.com
 Domain, api.kameleoon.com
 Domain, api.keen.io
@@ -5089,7 +5005,6 @@ Domain, api.mapps.uve.weibo.com
 Domain, api.maropost.com
 Domain, api.max79.win
 Domain, api.mb-click.jp
-Domain, api.mcwbiz.com
 Domain, api.megacool.co
 Domain, api.metrics.heroku.com
 Domain, api.mgid.com
@@ -5155,8 +5070,6 @@ Domain, api.placed.com
 Domain, api.platform.letv.com
 Domain, api.player.xcal.tv
 Domain, api.poll.aiseet.atianqi.com
-Domain, api.popads.net
-Domain, api.popcash.net
 Domain, api.popin.cc
 Domain, api.postscript.io
 Domain, api.ppoi.org
@@ -5164,7 +5077,6 @@ Domain, api.primecaster.net
 Domain, api.proba.ai
 Domain, api.prooffactor.com
 Domain, api.proofpositivemedia.com
-Domain, api.pubmatic.com
 Domain, api.pubnative.net
 Domain, api.purpleads.io
 Domain, api.pushdi.com
@@ -5207,7 +5119,6 @@ Domain, api.share.mob.com
 Domain, api.shbet3.com
 Domain, api.shbetvv.com
 Domain, api.shoppingminds.net
-Domain, api.shuaji.360.cn
 Domain, api.shuzilm.cn
 Domain, api.simpleanalytics.io
 Domain, api.sky88.club
@@ -5254,7 +5165,6 @@ Domain, api.tr.blismedia.com
 Domain, api.trackuity.com
 Domain, api.treasuredata.com
 Domain, api.triver.jp
-Domain, api.trwl1.com
 Domain, api.ts.feedback.71.am
 Domain, api.ts.feedback.qy.net
 Domain, api.tuisong.baidu.com
@@ -5310,7 +5220,6 @@ Domain, api.yidaomobi.com
 Domain, api.yieldlove-ad-serving.net
 Domain, api.youngle.tech
 Domain, api.youxiaoad.com
-Domain, api.youzu.com
 Domain, api.yuedu.iqiyi.com
 Domain, api.zanox.com
 Domain, api.zcoup.com
@@ -5370,7 +5279,6 @@ Domain, appmarket.api.gsxnj.cn
 Domain, apps.ad-x.co.uk
 Domain, apps.bytesfield.com
 Domain, apps.haraads.com
-Domain, appshake.adspirit.de
 Domain, appvast.adsafeprotected.com
 Domain, appwall.api.airpush.com
 Domain, apx.moatads.com
@@ -5551,7 +5459,6 @@ Domain, bad1.51gxqm.com
 Domain, badjs.qq.com
 Domain, badjs.weixinbridge.com
 Domain, badsender.fr
-Domain, badspads.com
 Domain, bafilerinix-pro.com
 Domain, baichuan-sdk.alicdn.com
 Domain, baichuan.baidu.com
@@ -5598,7 +5505,6 @@ Domain, banner-server.winecountry.com
 Domain, banner.0catch.com
 Domain, banner.50megs.com
 Domain, banner.5giay.vn
-Domain, banner.adriver.ru
 Domain, banner.adserverpub.com
 Domain, banner.agoda.com
 Domain, banner.alimama.com
@@ -5709,7 +5615,6 @@ Domain, bdplus.baidu.com
 Domain, bds.snssdk.com
 Domain, bdsearch.2345.com
 Domain, bdsp.x.jd.com
-Domain, bdyingxiaocms.cdn.bcebos.com
 Domain, be-ms.teads.tv
 Domain, be.ads.justpremium.com
 Domain, be.adserver.yahoo.com
@@ -5796,7 +5701,6 @@ Domain, blisspoint.us-east-1.stinger-ad.bidr.io
 Domain, blisspoint.us-west-2.stinger-ad.bidr.io
 Domain, blog.ero-advertising.com
 Domain, blog.intext.ero-advertising.com
-Domain, blog.popads.net
 Domain, blogad01.myweb.hinet.net
 Domain, blogad02.myweb.hinet.net
 Domain, blogads.com
@@ -5811,7 +5715,6 @@ Domain, blueq-system.pro
 Domain, blurtrade.pro
 Domain, bm.alimama.cn
 Domain, bmvip.alimama.cn
-Domain, bnr6txockztw.l.adsco.re
 Domain, bo.goadservices.com
 Domain, boffoadsapi.com
 Domain, boilingmadsoup.com
@@ -5881,7 +5784,6 @@ Domain, brynvalorque-uk.pro
 Domain, bs-meta.yandex.ru
 Domain, bs.l.qq.com
 Domain, bs.yandex.ru
-Domain, bskn.pro
 Domain, bss.pandora.xiaomi.com
 Domain, btc-veldruno864.pro
 Domain, btc720-neriva.pro
@@ -5914,7 +5816,6 @@ Domain, c.ad6media.fr
 Domain, c.admaster.com.cn
 Domain, c.adsco.re
 Domain, c.adskeeper.co.uk
-Domain, c.adsymptotic.com
 Domain, c.adx.2345.com
 Domain, c.agrantsem.com
 Domain, c.alimama.com
@@ -6062,7 +5963,6 @@ Domain, cdn-api.appadhoc.com
 Domain, cdn-creatives-highwinds-prd.unityads.unity3d.com
 Domain, cdn-f.adsmoloco.com
 Domain, cdn-haokanapk.baidu.com
-Domain, cdn-html.adsfactor.net
 Domain, cdn-s2s.buysellads.net
 Domain, cdn-sdk-opt.getui.com
 Domain, cdn-store-icons-akamai-prd.unityads.unity3d.com.edgekey.net
@@ -6073,7 +5973,6 @@ Domain, cdn.ad.xiaomi.com
 Domain, cdn.ad1-click.com
 Domain, cdn.ad4game.com
 Domain, cdn.adaptv.advertising.com
-Domain, cdn.adc.eamobile.com
 Domain, cdn.adk2.co
 Domain, cdn.adk2.com
 Domain, cdn.adm.myhayo.com
@@ -6088,7 +5987,6 @@ Domain, cdn.adsninja.ca
 Domain, cdn.adspirit.de
 Domain, cdn.adsrvmedia.net
 Domain, cdn.adstract.com
-Domain, cdn.adsymptotic.com
 Domain, cdn.advanseads.com
 Domain, cdn.advertserve.com
 Domain, cdn.adviad.com
@@ -6112,7 +6010,6 @@ Domain, cdn.cmp.advertising.com
 Domain, cdn.connectad.io
 Domain, cdn.contentspread.net
 Domain, cdn.discoveryad.castoola.tv
-Domain, cdn.doublepimpads.com
 Domain, cdn.download.sweetpacks.com
 Domain, cdn.easy-ads.com
 Domain, cdn.elasticad.net
@@ -6138,7 +6035,6 @@ Domain, cdn.proadscdn.com
 Domain, cdn.propellerads.com
 Domain, cdn.puata.info
 Domain, cdn.purpleads.io
-Domain, cdn.rdrads.com
 Domain, cdn.rossoad.com
 Domain, cdn.serving.ad.org.vn
 Domain, cdn.smartnews-ads.com
@@ -6194,7 +6090,6 @@ Domain, centro.pixel.ad
 Domain, ceravindo.pro
 Domain, ceres.iad-03.braze.com
 Domain, certaganhovento.pro
-Domain, certificates.godaddy.com
 Domain, cervatifaro.pro
 Domain, cervialtolanterna.pro
 Domain, cervix-ia83.pro
@@ -6214,7 +6109,6 @@ Domain, cfg-cdn.aiclk.com
 Domain, cfg.adsmogo.com
 Domain, cfg.flurry.com
 Domain, cguke-9h64o.ads.tremorhub.com
-Domain, ch615.wx.11h5.com
 Domain, chainlotemax-pro-pro.pages.dev
 Domain, chainovatrade-app.pro
 Domain, challenge.cityads.com
@@ -6295,7 +6189,6 @@ Domain, click.adv.livedoor.com
 Domain, click.advertnative.com
 Domain, click.affiliate.ameba.jp
 Domain, click.airmalta-mail.com
-Domain, click.alibaba.com
 Domain, click.atdmt.com
 Domain, click.axiatraders.com
 Domain, click.bes.baidu.com
@@ -6313,7 +6206,6 @@ Domain, click.classmates.com
 Domain, click.clktraker.com
 Domain, click.comm.rcibank.co.uk
 Domain, click.crm.ba.com
-Domain, click.d2pass.com
 Domain, click.dangdang.com
 Domain, click.dealshark.com
 Domain, click.digital.metaquestmail.com
@@ -6347,7 +6239,6 @@ Domain, click.i.southwesternrailway.com
 Domain, click.infoblox.com
 Domain, click.interactivebrands.com
 Domain, click.j-a-net.jp
-Domain, click.jasmin.com
 Domain, click.jve.net
 Domain, click.khingtracking.com
 Domain, click.kidslivesafe.com
@@ -6372,9 +6263,7 @@ Domain, click.payserve.com
 Domain, click.phanquang.vn
 Domain, click.plista.com
 Domain, click.qianqian.com
-Domain, click.rfp.fout.jp
 Domain, click.runcpa.com
-Domain, click.sakuralive.com
 Domain, click.searchnation.net
 Domain, click.sellmeyourtraffic.com
 Domain, click.sexmoney.com
@@ -6383,7 +6272,6 @@ Domain, click.speee-ad.jp
 Domain, click.ssp.d2c.ne.jp
 Domain, click.startappservice.com
 Domain, click.stat.hao.360.cn
-Domain, click.suning.cn
 Domain, click.tanx.com
 Domain, click.tianyaui.com
 Domain, click.top10sites.com
@@ -6552,11 +6440,9 @@ Domain, cpro.baidu.com
 Domain, cpro.baidustatic.com
 Domain, cpro.fangtoo.com
 Domain, cpro.zol.com.cn
-Domain, cpu-admin.baidu.com
 Domain, cpu-baidu-com-block.cdn.bcebos.com
 Domain, cpu.baidu.com
 Domain, cpucdn.baidu.com
-Domain, cr-p1.ladsp.com
 Domain, cr-p16.ladsp.com
 Domain, cra-arc-gc-ca.noads.biz
 Domain, crab.baidu.com
@@ -6615,7 +6501,6 @@ Domain, customer.iad-03.braze.com
 Domain, cvr.ad-brix.com
 Domain, cvrststednarisa.pro
 Domain, cvt.mydas.mobi
-Domain, cwcz58vbvwm0.n.adsco.re
 Domain, cws-iad1.conviva.com
 Domain, cws-iad4.conviva.com
 Domain, cyad1.cyworld.com
@@ -6746,7 +6631,6 @@ Domain, delivery05.ad4game.com
 Domain, delivery06.ad4game.com
 Domain, demo.adsame.com
 Domain, demo.adsparc.net
-Domain, demo.stickyadstv.com
 Domain, demobl.cityads.com
 Domain, demr.mspaceads.com
 Domain, denierac-rentecourt.pro
@@ -6776,7 +6660,6 @@ Domain, df.mic.mob.com
 Domain, df.mob.com
 Domain, dfe.mic.mob.com
 Domain, dfp.doubleclick.net
-Domain, dg9w4mgjy9ro.l.adsco.re
 Domain, diagnosis.ad.intl.xiaomi.com
 Domain, diagnosis.ad.xiaomi.com
 Domain, diff.smartadserver.com
@@ -6805,17 +6688,12 @@ Domain, dist.bpc.ad-stir.com
 Domain, divavillage.advertserve.com
 Domain, djurslandglimt.pro
 Domain, dk.adserver.yahoo.com
-Domain, dl-vip.bav.baidu.com
-Domain, dl-vip.pcfaster.baidu.co.th
 Domain, dl.2345.com
-Domain, dl.360safe.com
 Domain, dl.ad-stir.com
 Domain, dl.adview.cn
 Domain, dl.btii.cn
 Domain, dl.kjava.sina.cn
-Domain, dl.ops.baidu.com
 Domain, dl.union.ijinshan.com
-Domain, dl2.bav.baidu.com
 Domain, dlads.cn
 Domain, dlsdk.appsflyer.com
 Domain, dlvr.readserver.net
@@ -6830,7 +6708,6 @@ Domain, dm.jb51.net
 Domain, dm.mlstat.com
 Domain, dm.oadz.com
 Domain, dm.pstatp.com
-Domain, dm.shouwangba.cn
 Domain, dm.travelocity.com
 Domain, dmp.adviad.com
 Domain, dmp.vlion.cn
@@ -6874,7 +6751,6 @@ Domain, doubleclick.ne.jp
 Domain, doubleclick.net
 Domain, doublepimpads.com
 Domain, down.360.cn
-Domain, down.360safe.com
 Domain, down.apps.sina.cn
 Domain, down.us2.mclick.mobi
 Domain, down.winads.cn
@@ -6887,9 +6763,7 @@ Domain, download.123cw.cn
 Domain, download.2345.com
 Domain, download.350.com
 Domain, download.56.com
-Domain, download.88kwp.com
 Domain, download.adsage.com
-Domain, download.bav.baidu.com
 Domain, download.browseraccelerator.com
 Domain, download.cdn.sharelive.net
 Domain, download.cdn.torchbrowser.com
@@ -6905,8 +6779,6 @@ Domain, download.mclick.mobi
 Domain, download.mediaget.com
 Domain, download.qianka.com
 Domain, download.realtimegaming.com
-Domain, download.rising.com.cn
-Domain, download.sd.baidu.com
 Domain, download.sj.qq.com
 Domain, download.televisionfanatic.com
 Domain, download.uc.cn
@@ -6914,7 +6786,6 @@ Domain, download.wan.sohu.com
 Domain, download.weatherblink.com
 Domain, download.wildcard.applovin.com.edgekey.net
 Domain, download.yesmessenger.com
-Domain, download.youzu.com
 Domain, download.ytdownloader.com
 Domain, download2.marketengines.com
 Domain, download207.mediafire.com
@@ -6966,7 +6837,6 @@ Domain, dspimg.adsame.com
 Domain, dspwin.adsame.com
 Domain, dt.adsafeprotected.com
 Domain, dts.crispadvertising.com
-Domain, dtscout.rtb.adx1.com
 Domain, dtta.ero-advertising.com
 Domain, dtvc.adsafeprotected.com
 Domain, du88.pro
@@ -6980,7 +6850,6 @@ Domain, dw-collect.ksosoft.com
 Domain, dw-online.ksosoft.com
 Domain, dymarionkeldovax.pro
 Domain, dyn.naiadsystems.com
-Domain, dyn.wps.cn
 Domain, dyna.agrantsem.com
 Domain, dynamic-dns.net
 Domain, dynamic-trevionsoftware.pro
@@ -7035,7 +6904,6 @@ Domain, edgexads.com
 Domain, edu-ad-test-cdn.cdn.bcebos.com
 Domain, eduardorodrigues.adv.br
 Domain, eedclicks.ero-advertising.com
-Domain, eee.dada8828.com
 Domain, efcad85fded269f462c434c4c5f84654a17d4a77.cws.conviva.com
 Domain, ehadvicedev.112.2o7.net
 Domain, ei.cnzz.com
@@ -7045,7 +6913,6 @@ Domain, ekstrabladet.pro
 Domain, ekstrabladetfocus.pro
 Domain, ekstrablanewsax.pro
 Domain, eldaranioai-pro.com
-Domain, elepocial.pro
 Domain, elevefinoble.pro
 Domain, eligibility-check.top
 Domain, eliteclouds.pro
@@ -7122,7 +6989,6 @@ Domain, eu.adventori.com
 Domain, eu.event.cmp.advertising.com
 Domain, eu.track.digitaladsystems.com
 Domain, eu2.madsone.com
-Domain, euiofapbmmtw.l.adsco.re
 Domain, eul.s.360.cn
 Domain, euniverseads.com
 Domain, eurolium.pro
@@ -7193,7 +7059,6 @@ Domain, fastgarantik.pro
 Domain, fastlane-adv.rubiconproject.com
 Domain, fasts-downloads.com
 Domain, fata.ero-advertising.com
-Domain, fathed.pro
 Domain, fav.simba.taobao.com
 Domain, fcanr.tracking.miui.com
 Domain, fcb8.mobi
@@ -7204,7 +7069,6 @@ Domain, fdads.sv.publicus.com
 Domain, fdkss.sbs
 Domain, fds.api.moji.com
 Domain, feed-image.baidu.com
-Domain, feed.baidu.com
 Domain, feedads.g.doubleclick.net
 Domain, feedback.uc.cn
 Domain, feeds.wise-click.com
@@ -7614,7 +7478,6 @@ Domain, helderborganisel.pro
 Domain, helderwinstode-click.pages.dev
 Domain, helmvoradvisors.store
 Domain, help.cnzz.com
-Domain, help.juicyads.com
 Domain, helvetiacoin.pro
 Domain, hercules.iad.appboy.com
 Domain, hexagon-analytics.com
@@ -7649,8 +7512,6 @@ Domain, hm3.cnzz.com
 Domain, hmma.baidu.com
 Domain, hnb2c.adsame.com
 Domain, homecoveika.pro
-Domain, homepage.adnxs.com
-Domain, homepage2.adnxs.com
 Domain, honeycomb.wps.cn
 Domain, hoplink.ksosoft.com
 Domain, hornsherredglimt.pro
@@ -7753,7 +7614,6 @@ Domain, i1.dl-ad.com
 Domain, i16-tb.isnssdk.com
 Domain, i16-tb.isnssdk.com.edgekey.net
 Domain, i18q.admaster.com.cn
-Domain, i4amb9u1wymi.l.adsco.re
 Domain, i79zj-tzyj9.ads.tremorhub.com
 Domain, i9.pro
 Domain, iab-imp-gateway.supersonicads.com
@@ -7881,7 +7741,6 @@ Domain, imgg-cdn.adskeeper.co.uk
 Domain, imgg.adskeeper.co.uk
 Domain, imgs.adverticum.net
 Domain, imgs.dlads.cn
-Domain, imgs.jads.co
 Domain, imgx.mediav.com
 Domain, immediate-pro-capex-it.com
 Domain, immediate-pro-capex-it.net
@@ -7994,8 +7853,6 @@ Domain, irelandnationaltradingplatform.pro
 Domain, irpmt.mail.163.com
 Domain, is-gateway.supersonicads.com
 Domain, is-tracking-pixel-api-prod.appspot.com
-Domain, isafe.pro
-Domain, isite.baidu.com
 Domain, isub.snssdk.com
 Domain, it.adserver.yahoo.com
 Domain, it.erosadv.com
@@ -8063,7 +7920,6 @@ Domain, js-api.otherlevels.com
 Domain, js.ad-score.com
 Domain, js.ad-stir.com
 Domain, js.ad7.com
-Domain, js.adnxs.com
 Domain, js.adscale.de
 Domain, js.adserverpub.com
 Domain, js.adsonar.com
@@ -8371,8 +8227,6 @@ Domain, m.analytics.126.net
 Domain, m.anycast.adnxs.com
 Domain, m.api.baifendian.com
 Domain, m.aty.cp45.ott.cibntv.net
-Domain, m.baidu.com.yiqisee.cn
-Domain, m.baidu.com.zhiduo.org
 Domain, m.beacon.sina.com.cn
 Domain, m.cityads.com
 Domain, m.clkservice.youdao.com
@@ -8437,7 +8291,6 @@ Domain, mainadv.com
 Domain, majetownia-pl.pro
 Domain, majetownia.pro
 Domain, mammut.vlion.cn
-Domain, manage.juicyads.com
 Domain, mangaadsnetwork.pics
 Domain, manifest-server.naiadsystems.com
 Domain, mantis.autoads.asia
@@ -8512,10 +8365,8 @@ Domain, media-ads.zaloapp.com
 Domain, media-api.maio.jp
 Domain, media.adrcdn.com
 Domain, media.ads.gfsrv.net
-Domain, media.adsymptotic.com
 Domain, media.boomads.com
 Domain, media.easyads.bg
-Domain, media.joinupads.com
 Domain, media.mobpartner.mobi
 Domain, media.mydas.mobi
 Domain, media.proadscdn.com
@@ -8524,7 +8375,6 @@ Domain, media2.adshuffle.com
 Domain, mediad2.jp
 Domain, mediation.adnxs.com
 Domain, mediav.com
-Domain, mediav.com.cn
 Domain, mediavisor.doubleclick.net
 Domain, medleyads.com
 Domain, medyanetads.com
@@ -8623,7 +8473,6 @@ Domain, mobi.oleviet777.com
 Domain, mobile-browser.me
 Domain, mobile-sdk-resources.jumio.com
 Domain, mobile-static.adsafeprotected.com
-Domain, mobile.adnxs.com
 Domain, mobile.adsafeprotected.com
 Domain, mobile.analytics.wildtangent.com
 Domain, mobile.anycast.adnxs.com
@@ -8703,7 +8552,6 @@ Domain, msn.directadvert.ru
 Domain, msn.oewabox.at
 Domain, msn.serving-sys.com
 Domain, msn.tns-cs.net
-Domain, msoftdl.360.cn
 Domain, mssdk-bu.bytedance.com
 Domain, mssdk.bytedance.com
 Domain, mssdk.volces.com
@@ -8901,7 +8749,6 @@ Domain, npfv.pro
 Domain, ns-strategy.cdn.bcebos.com
 Domain, ns1.cnzz.com
 Domain, ns2.cnzz.com
-Domain, ns7.adk2x.com
 Domain, ns8.adk2x.com
 Domain, nsads.hotwired.com
 Domain, nsads.sv.publicus.com
@@ -8954,7 +8801,6 @@ Domain, ocx.umeng.com
 Domain, oeeee.adsame.com
 Domain, oestefinenciotech.pro
 Domain, of.inviziads.com
-Domain, ofeetles.pro
 Domain, offers.propellerads.com
 Domain, offerx.pro
 Domain, office365-eu-update.com
@@ -8963,7 +8809,6 @@ Domain, offline-adv.oray.com
 Domain, offmsg.umeng.com
 Domain, og0d.animeadsacademy.pics
 Domain, ogads-pa.googleapis.com
-Domain, oia.zhihu.com
 Domain, okafintralis.pro
 Domain, okvip.pro
 Domain, olarkmedawi.pro
@@ -9027,7 +8872,6 @@ Domain, openads.zeads.com
 Domain, openadsnetwork.com
 Domain, openapi-news.meizu.com
 Domain, openapi.cymera.com
-Domain, openbox.mobilem.360.cn
 Domain, openjmacs.m.taobao.com
 Domain, openrcv.baidu.com
 Domain, opensdk.wlanbanlv.com
@@ -9052,7 +8896,6 @@ Domain, ordexiaprime-pro.pages.dev
 Domain, orencia.pflexads.com
 Domain, orfw.adsafeprotected.com
 Domain, org-upgrade.com
-Domain, origin-ads.exdynsrv.com
 Domain, origin-ads.exoclick.com
 Domain, orion.iad.appboy.com
 Domain, orkestria-click.pages.dev
@@ -9110,7 +8953,6 @@ Domain, p0-ad.adukwai.com
 Domain, p0-ad.byteimg.com
 Domain, p0-be-pack-sign.pglstatp-toutiao.com
 Domain, p0-orange.byteorge.com
-Domain, p0.tribution.mobi
 Domain, p1-ad-sign.byteimg.com
 Domain, p1-ad.adbkwai.com
 Domain, p1-ad.adkwai.com
@@ -9123,7 +8965,6 @@ Domain, p1-lm.adkwai.com
 Domain, p1-lm.adukwai.com
 Domain, p1-orange.byteorge.com
 Domain, p1.adkwai.com
-Domain, p1.tribution.mobi
 Domain, p10-ad-sign.byteimg.com
 Domain, p10-ad.adbkwai.com
 Domain, p10-ad.adkwai.com
@@ -9205,7 +9046,6 @@ Domain, p2-lm.adkwai.com
 Domain, p2-lm.adukwai.com
 Domain, p2-orange.byteorge.com
 Domain, p2.l.qq.com
-Domain, p2.tribution.mobi
 Domain, p20-ad-sign.byteimg.com
 Domain, p20-ad.adbkwai.com
 Domain, p20-ad.adkwai.com
@@ -9287,7 +9127,6 @@ Domain, p3-orange.byteorge.com
 Domain, p3.adhitzads.com
 Domain, p3.adkwai.com
 Domain, p3.l.qq.com
-Domain, p3.tribution.mobi
 Domain, p30-ad-sign.byteimg.com
 Domain, p30-ad.adbkwai.com
 Domain, p30-ad.adkwai.com
@@ -9311,7 +9150,6 @@ Domain, p4-ad.adukwai.com
 Domain, p4-ad.byteimg.com
 Domain, p4-be-pack-sign.pglstatp-toutiao.com
 Domain, p4-orange.byteorge.com
-Domain, p4.tribution.mobi
 Domain, p4dt2-0pwq8.ads.tremorhub.com
 Domain, p4dt2-4nrdw.ads.tremorhub.com
 Domain, p4dt2-8d2sv.ads.tremorhub.com
@@ -9327,7 +9165,6 @@ Domain, p5-ad.adukwai.com
 Domain, p5-ad.byteimg.com
 Domain, p5-be-pack-sign.pglstatp-toutiao.com
 Domain, p5-orange.byteorge.com
-Domain, p5.tribution.mobi
 Domain, p6-ad-sign.byteimg.com
 Domain, p6-ad.adbkwai.com
 Domain, p6-ad.adkwai.com
@@ -9335,7 +9172,6 @@ Domain, p6-ad.adukwai.com
 Domain, p6-ad.byteimg.com
 Domain, p6-be-pack-sign.pglstatp-toutiao.com
 Domain, p6-orange.byteorge.com
-Domain, p6.tribution.mobi
 Domain, p66-ad.adkwai.com
 Domain, p7-ad-sign.byteimg.com
 Domain, p7-ad.adbkwai.com
@@ -9344,7 +9180,6 @@ Domain, p7-ad.adukwai.com
 Domain, p7-ad.byteimg.com
 Domain, p7-be-pack-sign.pglstatp-toutiao.com
 Domain, p7-orange.byteorge.com
-Domain, p7.tribution.mobi
 Domain, p8-ad-sign.byteimg.com
 Domain, p8-ad.adbkwai.com
 Domain, p8-ad.adkwai.com
@@ -9352,7 +9187,6 @@ Domain, p8-ad.adukwai.com
 Domain, p8-ad.byteimg.com
 Domain, p8-be-pack-sign.pglstatp-toutiao.com
 Domain, p8-orange.byteorge.com
-Domain, p8.tribution.mobi
 Domain, p9-ad-sign.byteimg.com
 Domain, p9-ad.adbkwai.com
 Domain, p9-ad.adkwai.com
@@ -9360,7 +9194,6 @@ Domain, p9-ad.adukwai.com
 Domain, p9-ad.byteimg.com
 Domain, p9-be-pack-sign.pglstatp-toutiao.com
 Domain, p9-orange.byteorge.com
-Domain, p9.tribution.mobi
 Domain, paa-reporting-advertising.amazon
 Domain, paas-push-api.immomo.com
 Domain, pactodeudencia.pro
@@ -9421,7 +9254,6 @@ Domain, partner.magna.ru
 Domain, partner.pelikan.cz
 Domain, partner.sbaffiliates.com
 Domain, partner.shareaholic.com
-Domain, partner.sitemaji.com
 Domain, partner.tagscreator.com
 Domain, partnerad.l.doubleclick.net
 Domain, partnerad.l.google.com
@@ -9441,7 +9273,6 @@ Domain, pc.jipinyouwu.com
 Domain, pc.mobad.ijinshan.com
 Domain, pc.stgowan.com
 Domain, pc.videoclick.baidu.com
-Domain, pc.yingshi.tcclick.1kxun.mobi
 Domain, pc031-edgup.ads.tremorhub.com
 Domain, pc051-k4snh.ads.tremorhub.com
 Domain, pc083-0qo9e.ads.tremorhub.com
@@ -9564,7 +9395,6 @@ Domain, planning-analytics.ibmcloud.com
 Domain, planpathkleis.pro
 Domain, plataformadeinvestimentos.pro
 Domain, platform-api.sharethis.com
-Domain, platform.adsymptotic.com
 Domain, play.adsparc.com
 Domain, play.b52club.mobi
 Domain, play.sunmediaads.com
@@ -9598,7 +9428,6 @@ Domain, polished-field-74f1.katrinewade555kpr3.workers.dev
 Domain, polsocrescianza-it.pro
 Domain, polymorphicads.jp
 Domain, pop-dev.ad4game.com
-Domain, pop.ero-advertising.com
 Domain, pop.redirect.adsjudo.com
 Domain, popacs.ero-advertising.com
 Domain, popads.ero-advertising.com
@@ -9610,7 +9439,6 @@ Domain, pops.ero-advertising.com
 Domain, popunder.adsrevenue.net
 Domain, popup.msn.com
 Domain, porchadvertise.com
-Domain, portal.adsfactor.net
 Domain, portesca-ai.pro
 Domain, portionier-moye.pro
 Domain, portmarzeai.pro
@@ -9702,7 +9530,6 @@ Domain, promote.biz.weibo.cn
 Domain, promotionalads.yahoo.co.jp
 Domain, promptexorexai.pro
 Domain, pronetadvertising.com
-Domain, propellerad.adk2x.com
 Domain, propellerads.com
 Domain, prosnazew.pro
 Domain, prosperaourodinamica.pro
@@ -9711,7 +9538,6 @@ Domain, protect.advancedcleaner.com
 Domain, proton-int.flurry.com
 Domain, proton.flurry.com
 Domain, proue-rendalia.pro
-Domain, provincia.adnxs.com
 Domain, proximityads.flipcorp.com
 Domain, proximus-ai.pro
 Domain, proxy-mob-cld.alicdn.com
@@ -9805,7 +9631,6 @@ Domain, qhm1.cnzz.com
 Domain, qhm2.cnzz.com
 Domain, qianclick.baidu.com
 Domain, qianlong.adsame.com
-Domain, qihoo.cn
 Domain, qijywei.pro
 Domain, qikdownloads.com
 Domain, qlplatformtech.pro
@@ -9853,7 +9678,6 @@ Domain, r.mobpartner.mobi
 Domain, r.msn.com
 Domain, r.refinedads.com
 Domain, r.teads.tv
-Domain, r.wallstrads.com
 Domain, r2.adwo.com
 Domain, r3.adwo.com
 Domain, ra.gtimg.com
@@ -9862,7 +9686,6 @@ Domain, rad.live.com
 Domain, rad.msn.com
 Domain, rad.reporo.net
 Domain, raddus.bayescom.com
-Domain, radio.stickyadstv.com
 Domain, radomkaposel.pro
 Domain, rads.msn.com
 Domain, rads.stackoverflow.com
@@ -9881,7 +9704,6 @@ Domain, rainewsvox.pro
 Domain, rampidads.com
 Domain, rapportance.pro
 Domain, rata.ero-advertising.com
-Domain, rationalan.pro
 Domain, ravelizio.pro
 Domain, ravolizio.pro
 Domain, rayli.adsame.com
@@ -9891,7 +9713,6 @@ Domain, rcadserver.com
 Domain, rcm-eu.amazon-adsystem.com
 Domain, rcm-fe.amazon-adsystem.com
 Domain, rcm-na.amazon-adsystem.com
-Domain, rcv.a-i-ad.com
 Domain, rcv.aiclk.com
 Domain, rcv.mobad.ijinshan.com
 Domain, rcv.union-wifi.com
@@ -10031,7 +9852,6 @@ Domain, roksh.pro
 Domain, romanexgpt-click.pages.dev
 Domain, romezia.pro
 Domain, romezio.pro
-Domain, rosemand.pro
 Domain, rospudazew.pro
 Domain, rotanev.iad-03.braze.com
 Domain, rotator.beginads.com
@@ -10396,7 +10216,6 @@ Domain, scribe.twitter.com
 Domain, script.mclick.mobi
 Domain, script.proadscdn.com
 Domain, scrollingads.hustlermegapass.com
-Domain, sd.360.cn
 Domain, sdapprecv.app.cntvwb.cn
 Domain, sdfp.snssdk.com
 Domain, sdk-02.moengage.com
@@ -10504,7 +10323,6 @@ Domain, sdk.ssp.admobile.top
 Domain, sdk.starbolt.io
 Domain, sdk.stat.foreign.nearme.com.cn
 Domain, sdk.streamrail.com
-Domain, sdk.talkingdata.com
 Domain, sdk.tf.360.cn
 Domain, sdk.tianmu.mobi
 Domain, sdk.upush.co
@@ -10552,7 +10370,6 @@ Domain, secure-verify-update.ddns.info
 Domain, secure.adnxs.com
 Domain, secure.ads.placeiq.com
 Domain, secure.analytics.ihg.com
-Domain, secure.juicyads.com
 Domain, secure.leadback.advertising.com
 Domain, secure.mediav.com
 Domain, secure.medleyads.com
@@ -10606,14 +10423,12 @@ Domain, service.ad.adesk.com
 Domain, service.ad.duomi.com
 Domain, service.jiagu.360.cn
 Domain, servicer.adskeeper.co.uk
-Domain, servicer.traffic-media.co.uk
 Domain, services.insurads.com
 Domain, serving.ad.org.vn
 Domain, sestat.baidu.com
 Domain, settings-analytics.hotstar.com
 Domain, setup.advancedcleaner.com
 Domain, seure-update.fartit.com
-Domain, sf.adsfactor.net
 Domain, sf.vserv.mobi
 Domain, sf1-be-pack.pglstatp-toutiao.com
 Domain, sf3-be-pack.pglstatp-toutiao.com
@@ -10634,7 +10449,6 @@ Domain, sgp.o2o.api.xiaomi.com
 Domain, sgp.smartadserver.com
 Domain, sgpixel.adsafeprotected.com
 Domain, sgsnssdk.com.edgekey.net
-Domain, shadu.baidu.com
 Domain, shake.360.cn
 Domain, shake.f.360.cn
 Domain, shapez.gameads.io
@@ -10643,7 +10457,6 @@ Domain, share-server.com
 Domain, share-stores.com
 Domain, share.baidu.com
 Domain, share.mob.com
-Domain, share.sharegames.info
 Domain, sharebar.addthiscdn.com
 Domain, shared-download.com
 Domain, shared.iad.appboy.com
@@ -10656,7 +10469,6 @@ Domain, shooyukan.pro
 Domain, shopcoveika.pro
 Domain, shoppingads.com
 Domain, short-share.com
-Domain, shouji.360.cn
 Domain, show-3.mediav.com
 Domain, show-f.mediav.com
 Domain, show-g.mediav.com
@@ -10865,7 +10677,6 @@ Domain, st-vcdn.anthill.vn
 Domain, st.ad.adnow.com
 Domain, st.ad.smaclick.com
 Domain, st.admin.iad.eclick.vn
-Domain, st.adnxs.com
 Domain, st.adsplay.net
 Domain, st.n.ads2-adnow.com
 Domain, st.pay-click.ru
@@ -10924,7 +10735,6 @@ Domain, static.adsota.com
 Domain, static.adsplay.net
 Domain, static.adverge.ir
 Domain, static.adwo.com
-Domain, static.adxadserv.com
 Domain, static.alimama.com
 Domain, static.doubleclick.net
 Domain, static.download.mclick.mobi
@@ -10933,11 +10743,9 @@ Domain, static.g.iqiyi.com
 Domain, static.googleadsserving.cn
 Domain, static.i.mediav.com
 Domain, static.ifa.camads.net
-Domain, static.inter1ads.com
 Domain, static.inviziads.com
 Domain, static.jcvba.com
 Domain, static.ju.mediav.com
-Domain, static.juicyads.com
 Domain, static.jupin.mediav.com
 Domain, static.l3.cdn.adsucks.com
 Domain, static.mediav.com
@@ -10963,7 +10771,6 @@ Domain, stats.ero-advertising.com
 Domain, stats.g.doubleclick.net
 Domain, stats.guess.tf.360.cn
 Domain, stats.ipinyou.com
-Domain, stats.juicyads.com
 Domain, stats.l.doubleclick.net
 Domain, stats.mokeedev.com
 Domain, stats.netsolads.com
@@ -11045,7 +10852,6 @@ Domain, superad2.com.sg
 Domain, supersonicads-a.akamaihd.net
 Domain, supersonicads.com
 Domain, support.browser.heytapmobi.com
-Domain, support.stickyadstv.com
 Domain, sureads.com
 Domain, survey.admaster.com.cn
 Domain, survey.g.doubleclick.net
@@ -11085,15 +10891,9 @@ Domain, sync-eb.ads.yieldmo.com
 Domain, sync-share.com
 Domain, sync.ad-stir.com
 Domain, sync.adaptv.advertising.com
-Domain, sync.adk2x.com
 Domain, sync.ads.yieldmo.com
-Domain, sync.adsniper.ru
 Domain, sync.adspruce.com
-Domain, sync.adsrvmedia.adk2x.com
-Domain, sync.adstract.adk2x.com
 Domain, sync.adviad.com
-Domain, sync.adx.adnxs.com
-Domain, sync.ero-advertising.com
 Domain, sync.monarchads.com
 Domain, sync.smartadserver.com
 Domain, sync.teads.tv
@@ -11104,18 +10904,15 @@ Domain, syndication-evo.exoclick.com
 Domain, syndication-gceuw1.exoclick.com
 Domain, syndication-p.exoclick.com
 Domain, syndication-whk1.exoclick.com
-Domain, syndication.adk2x.com
 Domain, syndication.adlinknetwork.vn
 Domain, syndication.advertiserurl.com
 Domain, syndication.cntrafficpro.com
-Domain, syndication.ero-advertising.com
 Domain, syndication.exdynsrv.com
 Domain, syndication.exoclick.com
 Domain, syndication.exosrv.com
 Domain, syndication.intel.com
 Domain, syndication.jsadapi.com
 Domain, syndication.optimizesrv.com
-Domain, syndication.realsrv.com
 Domain, syndication.traffichaus.com
 Domain, syndication.trafficreps.com
 Domain, syzbh66.xyz
@@ -11214,7 +11011,6 @@ Domain, tcp.push.mob.com
 Domain, tdc.advertorials.dk
 Domain, tdcv3.talkingdata.net
 Domain, tdsdk.cpatrk.net
-Domain, tdwv1.talkingdata.com
 Domain, te.advance.net
 Domain, te.stamfordadvocate.com
 Domain, teads-match.dotomi.com
@@ -11317,7 +11113,6 @@ Domain, tk2-usa.advlion.com
 Domain, tk2.advlion.com
 Domain, tkads.millemedia.de
 Domain, tl.oneway.mobi
-Domain, tm.ad-srv.net
 Domain, tm.ads.sportradar.com
 Domain, tm.r-ad.ne.jp
 Domain, tm2.r-ad.ne.jp
@@ -11405,7 +11200,6 @@ Domain, tr.wl.webads.nl
 Domain, tra2.api.baifendian.com
 Domain, trace.690.co
 Domain, trace.ad7.com
-Domain, trace.ledu.com
 Domain, trace.m1905.cn
 Domain, trace.qq.com
 Domain, trace.rtbasia.com
@@ -11433,7 +11227,6 @@ Domain, track.superad2.com.sg
 Domain, track.uc.cn
 Domain, track.wesdk.co
 Domain, track.xapads.com
-Domain, trackadsb1.com
 Domain, tracker-api.my.com
 Domain, tracker.baidu.com
 Domain, tracker.ero-advertising.com
@@ -11489,7 +11282,6 @@ Domain, traffic.adxprtz.com
 Domain, traffic.buyservices.com
 Domain, traffic.emsservice.de
 Domain, traffic.focuusing.com
-Domain, traffic.fstsrv.com
 Domain, traffic.getmyads.com
 Domain, traffic.hyteck.de
 Domain, traffic.mindviz.com
@@ -11518,7 +11310,6 @@ Domain, trioadvisor.fr
 Domain, trk-pcweb.api.zaloapp.com
 Domain, trk.4ff.pro
 Domain, trk.hot-mob.com
-Domain, trk.obix.pro
 Domain, trk.superads.cn
 Domain, trkprod.upst86.com
 Domain, trocadaria-pt.pro
@@ -11566,7 +11357,6 @@ Domain, tw.api.vpon.com
 Domain, tw2.adserver.yahoo.com
 Domain, twierdzazyskonir.pro
 Domain, twitter.cm
-Domain, two.stickyadstv.com
 Domain, tx-ad.a.yximgs.com
 Domain, tx-cfg-u1.ubixioe.com
 Domain, tx-data-u1.ubixioe.com
@@ -11651,7 +11441,6 @@ Domain, union.maccms.com
 Domain, union.sogou.com
 Domain, unionai.pro
 Domain, unionimage.baidu.com
-Domain, unionsug.baidu.com
 Domain, uniontradeplatform.pro
 Domain, unitplus-ki.pro
 Domain, unityads.unity.cn
@@ -11701,7 +11490,6 @@ Domain, update.tas.yieldmo.com
 Domain, update.wo.gumgum.com
 Domain, update.wps.cn
 Domain, update.wtag.adaptv.advertising.com
-Domain, updates.guitar-pro.com
 Domain, updatesdk.avlyun.com
 Domain, updatesecure.pro
 Domain, upfile-drcn.platform.hicloud.com
@@ -11711,7 +11499,6 @@ Domain, upgrade-ms-home.com
 Domain, upgrade.api.my7v.com
 Domain, upgrade.mishop.pandora.xiaomi.com
 Domain, upgrade.thejeu.com
-Domain, upgrade.xl9.xunlei.com
 Domain, upoll.umengcloud.com
 Domain, uppyads.com
 Domain, ups.analytics.yahoo.com
@@ -12218,13 +12005,10 @@ Domain, vynosifytech.pro
 Domain, vz-cdn.trafficjunky.net
 Domain, vz-cdn2.trafficjunky.net
 Domain, vznosnatel.pro
-Domain, w.adsco.re
 Domain, w.cnzz.com
 Domain, w.extreme-dm.com
 Domain, w.fancyapi.com
-Domain, w.gdown.baidu.com
 Domain, w.l.qq.com
-Domain, w.x.baidu.com
 Domain, w0.extreme-dm.com
 Domain, w0.gskwai.com
 Domain, w1.extreme-dm.com
@@ -12265,7 +12049,6 @@ Domain, wahacondrax.iad-03.braze.com
 Domain, walle.bayescom.com
 Domain, wallet.advcash.com
 Domain, wan.2345.com
-Domain, wan.adk2x.com
 Domain, wangmeng.baidu.com
 Domain, wap.hot-mob.com
 Domain, wapwbclick.mobile.sina.cn
@@ -12315,7 +12098,6 @@ Domain, websdk.appsflyer.com
 Domain, websdk.moengage.com
 Domain, websgsadvert.sanguosha.com
 Domain, webview.unityads.unity3d.com
-Domain, weishi.baidu.com
 Domain, weixin.renrenying.com
 Domain, wenku-cms.bj.bcebos.com
 Domain, wer.qdwght.com
@@ -12350,7 +12132,6 @@ Domain, wisepush.video.baidu.com
 Domain, wislokalatarnia.pro
 Domain, wkraodglos.pro
 Domain, wks.ero-advertising.com
-Domain, wlaph4nlrn63.l.adsco.re
 Domain, wlb1.cdn.stickyadstv.com.akadns.net
 Domain, wlb2.cdn.stickyadstv.com.akadns.net
 Domain, wlneteller.adsrv.eacdn.com
@@ -12472,7 +12253,6 @@ Domain, www.2fbanners.ero-advertising.com
 Domain, www.2fflatfee.ero-advertising.com
 Domain, www.2fspeedclicks.ero-advertising.com
 Domain, www.30avapro.pro
-Domain, www.360.cn
 Domain, www.360ads.com
 Domain, www.3ds.ero-advertising.com
 Domain, www.4anners.ero-advertising.com
@@ -12538,7 +12318,6 @@ Domain, www.adevarul-ro.pro
 Domain, www.adf.ero-advertising.com
 Domain, www.adfpaces.ero-advertising.com
 Domain, www.adipexai.pro
-Domain, www.adk2x.com
 Domain, www.admarket.mobi
 Domain, www.admaster.com.cn
 Domain, www.adnxs.com
@@ -12560,7 +12339,6 @@ Domain, www.adsbtrack.com
 Domain, www.adsbtrk.com
 Domain, www.adscampaign.com
 Domain, www.adscience.nl
-Domain, www.adsco.re
 Domain, www.adsedo.com
 Domain, www.adselector.com
 Domain, www.adsensecustomsearchads.com
@@ -12579,7 +12357,6 @@ Domain, www.adsinimages.com
 Domain, www.adskeeper.co.uk
 Domain, www.adsmogo.com
 Domain, www.adsmogo.net
-Domain, www.adsniper.ru
 Domain, www.adsoftware.com
 Domain, www.adsota.com
 Domain, www.adspacds.ero-advertising.com
@@ -12595,16 +12372,12 @@ Domain, www.adspeed.com
 Domain, www.adspics.com
 Domain, www.adsplay.net
 Domain, www.adspoll.com
-Domain, www.adspyglass.com
-Domain, www.adsrvmedia.adk2x.com
 Domain, www.adsrvr.org
 Domain, www.adsspaces.ero-advertising.com
 Domain, www.adstaces.ero-advertising.com
 Domain, www.adstogo.com
-Domain, www.adstract.adk2x.com
 Domain, www.adsupply.com
 Domain, www.adsupplyads.com
-Domain, www.adsymptotic.com
 Domain, www.adszooks.com
 Domain, www.adt.com.vn
 Domain, www.adv.axiatraders.com
@@ -12618,7 +12391,6 @@ Domain, www.adventurefeeds.com
 Domain, www.adventuroushome.com
 Domain, www.adversal.com
 Domain, www.adversalservers.com
-Domain, www.adverster.com
 Domain, www.adverterenbijrtl.nl
 Domain, www.adverterenbijsbs.nl
 Domain, www.adverterenzeeland.nl
@@ -12636,7 +12408,6 @@ Domain, www.advtsrz.bond
 Domain, www.adw.ero-advertising.com
 Domain, www.adwo.com
 Domain, www.adwpaces.ero-advertising.com
-Domain, www.adx.adnxs.com
 Domain, www.aegiscorporateadvisory.digital
 Domain, www.aegtegarantning.pro
 Domain, www.africapital-ai.pro
@@ -12967,7 +12738,6 @@ Domain, www.corslakeadvisors.store
 Domain, www.cortextradeix.pro
 Domain, www.corvus-intelligence.pro
 Domain, www.cpmadvisors.com
-Domain, www.cpro.baidu.com
 Domain, www.credolano-click.pages.dev
 Domain, www.cresta-ahorranza.pro
 Domain, www.crestmont-capital.pro
@@ -13037,7 +12807,6 @@ Domain, www.dospijosta-hr.pro
 Domain, www.doubleclick.com
 Domain, www.doubleclick.ne.jp
 Domain, www.doubleclick.net
-Domain, www.doublepimpads.com
 Domain, www.down1oads.com
 Domain, www.download.inboxace.com
 Domain, www.download.televisionfanatic.com
@@ -13045,7 +12814,6 @@ Domain, www.download.weatherblink.com
 Domain, www.downloads-whatsapp.com
 Domain, www.downloads.fmcgtp.com
 Domain, www.dracennify.pro
-Domain, www.dropped-click.com
 Domain, www.dsads123a.is-best.net
 Domain, www.dtta.ero-advertising.com
 Domain, www.ducatwick-data.pro
@@ -13660,7 +13428,6 @@ Domain, www.polished-field-74f1.katrinewade555kpr3.workers.dev
 Domain, www.polsocrescianza-it.pro
 Domain, www.popacs.ero-advertising.com
 Domain, www.popads.ero-advertising.com
-Domain, www.popads.net
 Domain, www.popadvert.com
 Domain, www.portesca-ai.pro
 Domain, www.portionier-moye.pro
@@ -13672,7 +13439,6 @@ Domain, www.posjedarana.pro
 Domain, www.postads24.com
 Domain, www.postnewsads.com
 Domain, www.poundledgerix-uk.pro
-Domain, www.poweredbyliquidfire.mobi
 Domain, www.pravix-ai.pro
 Domain, www.prebid.adnxs.com
 Domain, www.predictivadvertising.com
@@ -13927,7 +13693,6 @@ Domain, www.steadvestor.com
 Domain, www.steenbergen.web.ero-advertising.com
 Domain, www.steenluxeris.pro
 Domain, www.stewardonadvisors.space
-Domain, www.stickyadstv.com
 Domain, www.stjernerendem-click.pages.dev
 Domain, www.stock3ai-system.pro
 Domain, www.stonecredholm-click.pages.dev
@@ -14016,7 +13781,6 @@ Domain, www.tpaohisseleri.pro
 Domain, www.tpaokazanc.pro
 Domain, www.tpaoyatirimprogrami.pro
 Domain, www.track.adsfast.com
-Domain, www.trackadsb1.com
 Domain, www.tracking.beginads.com
 Domain, www.tracking.ero-advertising.com
 Domain, www.trackkionexxp.pro
@@ -14400,7 +14164,6 @@ Domain, yucemizandanim.pro
 Domain, yukselaxivon-pro.com
 Domain, yumao.puata.info
 Domain, yx.wucheshu.top
-Domain, yzzp6uymvil4.l.adsco.re
 Domain, z-eu.amazon-adsystem.com
 Domain, z-na.amazon-adsystem.com
 Domain, z.blogads.com
@@ -14421,7 +14184,6 @@ Domain, z5.cnzz.com
 Domain, z6.cnzz.com
 Domain, z7.cnzz.com
 Domain, z8.cnzz.com
-Domain, z8lhtkgsjatk.n.adsco.re
 Domain, z9.cnzz.com
 Domain, zads.me.zing.vn
 Domain, zads.zedo.com
