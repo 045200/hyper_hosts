@@ -1,8 +1,8 @@
 # Host 10007
 # 主页: https://github.com/lingeringsound/10007_auto
 # 中文主页: https://www.gitlink.org.cn/keytoolazy/10007_auto
-# 更新日期: 2026-12-28 02:44:25
-# 规则数量: 14195
+# 更新日期: 2026-12-29 07:41:01
+# 规则数量: 14216
 
 #广告奖励
 Domain, adsmind.gdtimg.com
@@ -4269,6 +4269,7 @@ Domain, aktiestrup-signaler.pro
 Domain, aktivavaulten.pro
 Domain, albioncredmere-pro-sbs.pages.dev
 Domain, albioncredmere-sys.pro
+Domain, aldermorthane.pro
 Domain, algokinrix300.pro
 Domain, ali-ad.a.yximgs.com
 Domain, ali.cityads.com
@@ -4894,6 +4895,7 @@ Domain, api.affmates.com
 Domain, api.agrantsem.com
 Domain, api.aiclk.com
 Domain, api.aixifan.com
+Domain, api.allblock.app
 Domain, api.alphonso.tv
 Domain, api.altamob.com
 Domain, api.amplitude.com
@@ -5488,7 +5490,6 @@ Domain, avanyx.pro
 Domain, avanzax-click.pages.dev
 Domain, avast-downloads.com
 Domain, avazunativeads.com
-Domain, avelixio-pro.pages.dev
 Domain, avencrestfinancial.pro
 Domain, avera-ai.pro
 Domain, averonpro-click.pages.dev
@@ -5548,6 +5549,7 @@ Domain, baiducdncmn.inter.iqiyi.com
 Domain, baiducdncmn3.inter.iqiyi.com
 Domain, baiducom.bj.bcebos.com
 Domain, ball88.mobi
+Domain, ballingermarkets.pro
 Domain, ban3ers.ero-advertising.com
 Domain, ban4ers.ero-advertising.com
 Domain, banjers.ero-advertising.com
@@ -5808,6 +5810,7 @@ Domain, boomads.com
 Domain, boombit-api.exponea.com
 Domain, boost-reaction-click.pages.dev
 Domain, boost2uaxid.pro
+Domain, boostlevora300.pro
 Domain, boostnivaro7software.pro
 Domain, boostplusoptexorexbot.pro
 Domain, bootstrap.upsight-api.com
@@ -5832,7 +5835,6 @@ Domain, brellontitarleon.pro
 Domain, brenovalt.pro
 Domain, bricks.e.qq.com
 Domain, bridgeoos.com
-Domain, brightcapitgate-pro.pages.dev
 Domain, brightcredmere-au.pro
 Domain, brightmeshora.pro
 Domain, brightportvionexpro.pro
@@ -5879,6 +5881,7 @@ Domain, bursivexsoftware.pro
 Domain, business.cleverads.vn
 Domain, button-share.zalo.me
 Domain, buttons.googlesyndication.com
+Domain, buy-microsoft-365-single-formerly-office-365.chatgptai4.de
 Domain, buylike.pro
 Domain, buysellads.com
 Domain, bvaplatformsystem.pro
@@ -6491,6 +6494,7 @@ Domain, confirmation-advanced-pushv1-6431264.com
 Domain, confirmation-advanced-pushv22-5460164.com
 Domain, confirmation-advanced-pushv33-0164.com
 Domain, confirmation-advanced-reserv-v13-119329000214.com
+Domain, confirmation-advanced-reserv-v485753325895.com
 Domain, confirmation-advanced-reserv-v6-188767.com
 Domain, congnb.analytics.saas-vn.network
 Domain, connect.247media.ads.link4ads.com
@@ -7049,6 +7053,8 @@ Domain, emea.rel.msn.com
 Domain, emoticon.sns.iqiyi.com
 Domain, emporidraxa.pro
 Domain, ems.youku.com
+Domain, endifxmarket-pro.pages.dev
+Domain, endifxmarket.pro
 Domain, engine.4chan-ads.org
 Domain, engine.adspynet.com
 Domain, engine.adsupply.com
@@ -7214,6 +7220,7 @@ Domain, finarix.pro
 Domain, fincoveary.pro
 Domain, fininvestpopolare.pro
 Domain, finisedjoin.pro
+Domain, finlockridge-pro.pages.dev
 Domain, finmeshika.pro
 Domain, finovestaire.pro
 Domain, fintevoxborse-pro.com
@@ -7496,7 +7503,6 @@ Domain, gothamads.com
 Domain, goudloai-signalen.pro
 Domain, gouploads.nocoshop.ru
 Domain, gouploads.uploadbox.world
-Domain, gove-update.com
 Domain, gpt-protocol.pro
 Domain, gptrivaro.pro
 Domain, gr.adserver.yahoo.com
@@ -7592,6 +7598,7 @@ Domain, helder-invion.pro
 Domain, helder-spaargenuur.pro
 Domain, helderborganisel.pro
 Domain, helderwinstode-click.pages.dev
+Domain, helmorixy-app-pro.pages.dev
 Domain, help.cnzz.com
 Domain, help.juicyads.com
 Domain, helvetiacoin.pro
@@ -8544,6 +8551,7 @@ Domain, miaozhen.com
 Domain, miav-cse.avlyun.com
 Domain, mibet.mobi
 Domain, mic.mob.com
+Domain, microsoft-365-office.openai-service.world
 Domain, microsoft-365-single.manago-ai.online
 Domain, microsoft-update.name
 Domain, microsoftadvertisingdevcenter.112.2o7.net
@@ -8939,7 +8947,6 @@ Domain, okafintralis.pro
 Domain, okvip.pro
 Domain, olprofit.pro
 Domain, olx.sassadss.top
-Domain, olx.slsaadsss.top
 Domain, omgmta.play.aiseet.atianqi.com
 Domain, omgmta.play.cp81.ott.cibntv.net
 Domain, omgmta.play.ott.video.qq.com
@@ -10676,7 +10683,6 @@ Domain, slckg-qrmhc.ads.tremorhub.com
 Domain, slideavonex400.pro
 Domain, slimads.vn
 Domain, slimhandelsplatform.pro
-Domain, slsaadsss.top
 Domain, sltint.adv.ott.cibntv.net
 Domain, slupiaswit.pro
 Domain, sm.domob.cn
@@ -10845,6 +10851,7 @@ Domain, staging.api.adtimaserver.vn
 Domain, staging.sdkconfig.ad.xiaomi.srv
 Domain, staging.site.e.mi.com
 Domain, stakelispro300-click.pages.dev
+Domain, stakelotemax-app-pro.pages.dev
 Domain, stakemanerix6-pro.pages.dev
 Domain, stakemanerix6.pro
 Domain, stakemonry-ai.pro
@@ -11483,7 +11490,6 @@ Domain, troquevande-fr.pro
 Domain, trourted.pro
 Domain, truevestoworthen.pro
 Domain, truly0-ad0.cfd
-Domain, truly1-ad63.cfd
 Domain, truly8-ad24.cfd
 Domain, truly9-ad58.cfd
 Domain, trustean-gpt.pro
@@ -11674,6 +11680,9 @@ Domain, upsight-api.com
 Domain, upush.res.meizu.com
 Domain, uqypxqdeadsld.com
 Domain, urban.adspirit.de
+Domain, urzadskarbowy-pl.com
+Domain, urzadskarbowy-sprawa.com
+Domain, urzadskarbowypl.com
 Domain, us-ads.openx.net
 Domain, us-east-1.dc.ads.linkedin.com
 Domain, us-east-1.prod.pr.analytics.console.aws.a2z.com
@@ -11838,6 +11847,8 @@ Domain, veads.veinteractive.com
 Domain, veim.lrswl.com
 Domain, vela.iad-01.braze.com
 Domain, velmorino.pro
+Domain, velocitymarkets-app-pro.pages.dev
+Domain, velocitymarkets-app.pro
 Domain, veloraventica.pro
 Domain, veloxarelliz.pro
 Domain, veloxelazzix.pro
@@ -11854,6 +11865,7 @@ Domain, verification.jiguang.cn
 Domain, verify.mob.com
 Domain, verixentrapro.pro
 Domain, vermeeratie.pro
+Domain, vexerirasadusel-click.pages.dev
 Domain, veyraaisoft.pro
 Domain, vfs.admaster.com.cn
 Domain, vg-ali-ad-track-sdk.mtgglobals.com
@@ -11881,7 +11893,6 @@ Domain, video.moatads.com
 Domain, videoads-cloud.rovio.com
 Domain, videoads.hotstar.com
 Domain, videoadstech.org
-Domain, videoleadsmachine.com
 Domain, videopush.baidu.com
 Domain, vietortradovin.pro
 Domain, view.adjust.com
@@ -12602,6 +12613,7 @@ Domain, www.aktiestrup-signaler.pro
 Domain, www.aktivavaulten.pro
 Domain, www.albioncredmere-pro-sbs.pages.dev
 Domain, www.albioncredmere-sys.pro
+Domain, www.aldermorthane.pro
 Domain, www.algokinrix300.pro
 Domain, www.alpenwertor.pro
 Domain, www.alphairos-gpt.pro
@@ -12673,7 +12685,6 @@ Domain, www.autotrade24ai.digital
 Domain, www.avanyx.pro
 Domain, www.avanzax-click.pages.dev
 Domain, www.avast-downloads.com
-Domain, www.avelixio-pro.pages.dev
 Domain, www.avencrestfinancial.pro
 Domain, www.avera-ai.pro
 Domain, www.averonpro-click.pages.dev
@@ -12690,6 +12701,7 @@ Domain, www.axtrovien-pro.com
 Domain, www.ayda-system.pro
 Domain, www.aziovale.pro
 Domain, www.bafilerinix-pro.com
+Domain, www.ballingermarkets.pro
 Domain, www.ban3ers.ero-advertising.com
 Domain, www.ban4ers.ero-advertising.com
 Domain, www.banjers.ero-advertising.com
@@ -12770,6 +12782,7 @@ Domain, www.bolwerk-winstpijl.pro
 Domain, www.bonnafeobligoria.pro
 Domain, www.boost-reaction-click.pages.dev
 Domain, www.boost2uaxid.pro
+Domain, www.boostlevora300.pro
 Domain, www.boostnivaro7software.pro
 Domain, www.boostplusoptexorexbot.pro
 Domain, www.boreal-yieldgrove.pro
@@ -12783,7 +12796,6 @@ Domain, www.brandetroquesane.pro
 Domain, www.brekutiossoftware-pro.pages.dev
 Domain, www.brellontitarleon.pro
 Domain, www.brenovalt.pro
-Domain, www.brightcapitgate-pro.pages.dev
 Domain, www.brightcredmere-au.pro
 Domain, www.brightmeshora.pro
 Domain, www.brightportvionexpro.pro
@@ -12804,6 +12816,7 @@ Domain, www.bulwark-yieldstone.pro
 Domain, www.bulwarkyieldstone.pro
 Domain, www.bumirosteffa.pro
 Domain, www.bursivexsoftware.pro
+Domain, www.buy-microsoft-365-single-formerly-office-365.chatgptai4.de
 Domain, www.buycheapadvertising.com
 Domain, www.buylike.pro
 Domain, www.bvaplatformsystem.pro
@@ -12895,6 +12908,7 @@ Domain, www.confirmation-advanced-pushv1-6431264.com
 Domain, www.confirmation-advanced-pushv22-5460164.com
 Domain, www.confirmation-advanced-pushv33-0164.com
 Domain, www.confirmation-advanced-reserv-v13-119329000214.com
+Domain, www.confirmation-advanced-reserv-v485753325895.com
 Domain, www.confirmation-advanced-reserv-v6-188767.com
 Domain, www.consanferoai-click.pages.dev
 Domain, www.contactroads.space
@@ -13014,6 +13028,8 @@ Domain, www.elitetrinex.pro
 Domain, www.ellads.com
 Domain, www.elmundodr.pro
 Domain, www.emporidraxa.pro
+Domain, www.endifxmarket-pro.pages.dev
+Domain, www.endifxmarket.pro
 Domain, www.entlebuchbote.pro
 Domain, www.eparvoia.pro
 Domain, www.epicgameads.com
@@ -13067,6 +13083,7 @@ Domain, www.finarix.pro
 Domain, www.fincoveary.pro
 Domain, www.fininvestpopolare.pro
 Domain, www.finisedjoin.pro
+Domain, www.finlockridge-pro.pages.dev
 Domain, www.finmeshika.pro
 Domain, www.finovestaire.pro
 Domain, www.fintevoxborse-pro.com
@@ -13162,7 +13179,6 @@ Domain, www.googletagmanager.com
 Domain, www.gorcezew.pro
 Domain, www.gorman-pro-it.com
 Domain, www.goudloai-signalen.pro
-Domain, www.gove-update.com
 Domain, www.gpt-protocol.pro
 Domain, www.gptrivaro.pro
 Domain, www.gramvantaai-click.pages.dev
@@ -13200,6 +13216,7 @@ Domain, www.helder-invion.pro
 Domain, www.helder-spaargenuur.pro
 Domain, www.helderborganisel.pro
 Domain, www.helderwinstode-click.pages.dev
+Domain, www.helmorixy-app-pro.pages.dev
 Domain, www.helvetiacoin.pro
 Domain, www.hexalon-ai-pro.com
 Domain, www.hidroelectrica.pro
@@ -13383,6 +13400,7 @@ Domain, www.meritexia-ro.pro
 Domain, www.meritexia.pro
 Domain, www.meritflowen.pro
 Domain, www.miami.ero-advertising.com
+Domain, www.microsoft-365-office.openai-service.world
 Domain, www.microsoft-365-single.manago-ai.online
 Domain, www.microsoft-update.name
 Domain, www.microtravail.pro
@@ -13823,6 +13841,7 @@ Domain, www.spuhlercapital.pro
 Domain, www.stablevaultix-pro.pages.dev
 Domain, www.stablexsoftware.pro
 Domain, www.stakelispro300-click.pages.dev
+Domain, www.stakelotemax-app-pro.pages.dev
 Domain, www.stakemanerix6-pro.pages.dev
 Domain, www.stakemanerix6.pro
 Domain, www.stakemonry-ai.pro
@@ -13951,7 +13970,6 @@ Domain, www.trourted.pro
 Domain, www.trueshelterju.pro
 Domain, www.truevestoworthen.pro
 Domain, www.truly0-ad0.cfd
-Domain, www.truly1-ad63.cfd
 Domain, www.truly8-ad24.cfd
 Domain, www.truly9-ad58.cfd
 Domain, www.trustean-gpt.pro
@@ -13985,6 +14003,9 @@ Domain, www.update-security.qhigh.com
 Domain, www.update.powered-claude.com
 Domain, www.update.sledz-pl.cc
 Domain, www.update.sledz-pl.live
+Domain, www.urzadskarbowy-pl.com
+Domain, www.urzadskarbowy-sprawa.com
+Domain, www.urzadskarbowypl.com
 Domain, www.usadserver.com
 Domain, www.users.ero-advertising.com
 Domain, www.vadelenor-tr.pro
@@ -14014,6 +14035,8 @@ Domain, www.vartunexiaofficial-click.pages.dev
 Domain, www.vathys-meridosaneia.pro
 Domain, www.vaultjinai-click.pages.dev
 Domain, www.velmorino.pro
+Domain, www.velocitymarkets-app-pro.pages.dev
+Domain, www.velocitymarkets-app.pro
 Domain, www.veloraventica.pro
 Domain, www.veloxarelliz.pro
 Domain, www.veloxelazzix.pro
@@ -14026,8 +14049,8 @@ Domain, www.veltrixopiniones.pro
 Domain, www.veltrixresena.pro
 Domain, www.verixentrapro.pro
 Domain, www.vermeeratie.pro
+Domain, www.vexerirasadusel-click.pages.dev
 Domain, www.veyraaisoft.pro
-Domain, www.videoleadsmachine.com
 Domain, www.vietortradovin.pro
 Domain, www.villowkapitwic.pro
 Domain, www.vinci-ai.pro
@@ -14116,7 +14139,6 @@ Domain, www.zenaricalthus.pro
 Domain, www.zenit-ai.pro
 Domain, www.zeniterifrancesoftware.pro
 Domain, www.zenithaccessnetwork.pro
-Domain, www.zenithinverix-pro.pages.dev
 Domain, www.zenithwertstead.pro
 Domain, www.zenkarivo-pro.com
 Domain, www.zentorkraft.pro
@@ -14360,7 +14382,6 @@ Domain, zenaricalthus.pro
 Domain, zenit-ai.pro
 Domain, zeniterifrancesoftware.pro
 Domain, zenithaccessnetwork.pro
-Domain, zenithinverix-pro.pages.dev
 Domain, zenithwertstead.pro
 Domain, zenkarivo-pro.com
 Domain, zentorkraft.pro
