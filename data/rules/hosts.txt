@@ -1,4 +1,4 @@
-# 最后更新时间: 2026-12-30 06:02:03
+# 最后更新时间: 2026-12-30 19:36:52
 # 规则总数: 18027
 # 项目地址: https://github.com/045200/hyper_hosts
 
@@ -5381,7 +5381,7 @@
 127.0.0.1	api.im.jpush.cn
 0.0.0.0	api.immomo.com
 0.0.0.0	api.indicative.com
-140.82.114.22	api.individual.githubcopilot.com
+140.82.113.22	api.individual.githubcopilot.com
 0.0.0.0	api.infinario.com
 127.0.0.1	api.inmobi.cn
 127.0.0.1	api.instabug.com
@@ -6685,7 +6685,7 @@
 0.0.0.0	call-ad-network-api.marchex.com
 127.0.0.1	callback.tradplusad.com
 0.0.0.0	camiltontrade.pro
-185.199.108.133	camo.githubusercontent.com
+185.199.111.133	camo.githubusercontent.com
 0.0.0.0	campaign.ad-brix.com
 127.0.0.1	campaign.adobe.com
 0.0.0.0	canorivex-click.pages.dev
@@ -6934,7 +6934,7 @@
 0.0.0.0	cellfun.mobi
 127.0.0.1	cellinfo.tingyun.com
 0.0.0.0	celureane.pro
-140.82.114.22	central.github.com
+140.82.114.21	central.github.com
 0.0.0.0	centralads.simpli.fi
 0.0.0.0	centro.pixel.ad
 0.0.0.0	ceres.iad-03.braze.com
@@ -8168,7 +8168,7 @@
 127.0.0.1	edu-ad-test-cdn.cdn.bcebos.com
 0.0.0.0	eduardorodrigues.adv.br
 127.0.0.1	education.data.cnzz.com
-140.82.113.22	education.github.com
+140.82.114.21	education.github.com
 0.0.0.0	eedclicks.ero-advertising.com
 0.0.0.0	eee.dada8828.com
 127.0.0.1	ef-dongfeng.tanx.com
@@ -8380,7 +8380,7 @@
 0.0.0.0	fata.ero-advertising.com
 0.0.0.0	fathed.pro
 0.0.0.0	fav.simba.taobao.com
-185.199.108.133	favicons.githubusercontent.com
+185.199.111.133	favicons.githubusercontent.com
 127.0.0.1	fb.umeng.com
 127.0.0.1	fc-feed.cdn.bcebos.com
 127.0.0.1	fc.yahoo.com
@@ -8759,19 +8759,19 @@
 0.0.0.0	gimg.baidu.com
 127.0.0.1	gini.snssdk.com
 20.205.243.166	gist.github.com
-16.15.215.139	github-cloud.s3.amazonaws.com
-54.231.197.242	github-com.s3.amazonaws.com
-54.231.199.82	github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.164.205	github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.182.109.170	github-production-user-asset-6210df.s3.amazonaws.com
-185.199.109.105	github.blog
+54.231.132.250	github-cloud.s3.amazonaws.com
+16.182.68.162	github-com.s3.amazonaws.com
+16.15.212.178	github-production-release-asset-2e65be.s3.amazonaws.com
+52.216.88.198	github-production-repository-file-5c1aeb.s3.amazonaws.com
+52.217.66.16	github-production-user-asset-6210df.s3.amazonaws.com
+185.199.110.105	github.blog
 20.27.177.113	github.com
 140.82.112.18	github.community
 20.43.185.14	github.dev
 185.199.110.154	github.githubassets.com
 146.75.45.194	github.global.ssl.fastly.net
 185.199.110.133	github.io
-185.199.108.133	github.map.fastly.net
+185.199.111.133	github.map.fastly.net
 185.199.110.153	githubstatus.com
 0.0.0.0	giustorendovita.pro
 127.0.0.1	gj.applog.uc.cn
@@ -12009,7 +12009,7 @@
 0.0.0.0	prismakontimonta.pro
 0.0.0.0	prismavlastaneia.pro
 127.0.0.1	privacy.api.intl.miui.com
-185.199.108.133	private-user-images.githubusercontent.com
+185.199.111.133	private-user-images.githubusercontent.com
 0.0.0.0	prizefestival.mobi
 0.0.0.0	pro-accesssoires.fr
 0.0.0.0	pro-factory.com
@@ -15516,7 +15516,7 @@
 0.0.0.0	vs9.gzcm.u3.ucweb.com
 0.0.0.0	vs9.gzct.u3.ucweb.com
 0.0.0.0	vs9.gzcu.u3.ucweb.com
-150.171.110.103	vscode.dev
+150.171.110.98	vscode.dev
 0.0.0.0	vscore.pro
 0.0.0.0	vserv.mobi
 127.0.0.1	vshi.tc.qq.com
