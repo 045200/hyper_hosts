@@ -1,8 +1,8 @@
 # Host 10007
 # 主页: https://github.com/lingeringsound/10007_auto
 # 中文主页: https://www.gitlink.org.cn/keytoolazy/10007_auto
-# 更新日期: 2026-12-31 04:35:22
-# 规则数量: 14216
+# 更新日期: 2026-12-31 13:29:08
+# 规则数量: 14288
 
 #广告奖励
 Domain, adsmind.gdtimg.com
@@ -223,6 +223,7 @@ Domain, 0.jump.shinyalto.pro
 Domain, 0.r.msn.com
 Domain, 0gtest.bj2cu.u3.ucweb.com
 Domain, 0latfee.ero-advertising.com
+Domain, 1-1ads.com
 Domain, 1-free-share-buttons.com
 Domain, 1.ad-locus.com
 Domain, 1.jump.shinyalto.pro
@@ -1647,12 +1648,10 @@ Domain, ads-go.adroi.com.cn
 Domain, ads-i2i.jp
 Domain, ads-img-al.xhscdn.com
 Domain, ads-img.mozilla.org
-Domain, ads-impressions.com
 Domain, ads-lb.serving-sys.cn
 Domain, ads-lfi3olnec7fr.stackpathdns.com
 Domain, ads-marketing-vivofs.vivo.com.cn
 Domain, ads-mediafin.adhese.com
-Domain, ads-monitor.xyz
 Domain, ads-nrc.adhese.com
 Domain, ads-pebblemedia.adhese.com
 Domain, ads-pixiv.net
@@ -2860,7 +2859,6 @@ Domain, ads.zedo.com
 Domain, ads.zeusclicks.com
 Domain, ads.zhinengxiyifang.cn
 Domain, ads.zijieapi.com
-Domain, ads.zorvec.name
 Domain, ads.ztod.com
 Domain, ads.zunia.vn
 Domain, ads.zynga.com
@@ -3538,7 +3536,6 @@ Domain, adserver.ro
 Domain, adserver.sandbox.cxad.cxense.com
 Domain, adserver.sanomawsoy.fi
 Domain, adserver.sciflicks.com
-Domain, adserver.scr.sk
 Domain, adserver.seniorfriendfinder.com
 Domain, adserver.sextracker.com
 Domain, adserver.shadow.snapads.com
@@ -3636,6 +3633,7 @@ Domain, adserving.autotrader.com
 Domain, adserving.fyi-marketing.com
 Domain, adserving.speedshiftmedia.com
 Domain, adserving.unibet.com
+Domain, adservingfactory.com
 Domain, adservingfront.com
 Domain, adservone.com
 Domain, adservrs.com
@@ -4234,6 +4232,7 @@ Domain, agency.adsota.com
 Domain, agentchannel.api.duapp.com
 Domain, agn.aty.cp45.ott.cibntv.net
 Domain, agonisurasystem.pro
+Domain, agt.p.360.cn
 Domain, ahacsweuthuh.l.adsco.re
 Domain, ahn.jiankang123.net
 Domain, ai-gpt-traderapp.pro
@@ -4417,6 +4416,7 @@ Domain, analytics.evn.com.vn
 Domain, analytics.ewz.ch
 Domain, analytics.explus.vn
 Domain, analytics.ext.go-tellm.com
+Domain, analytics.falais.com
 Domain, analytics.ff.avast.com
 Domain, analytics.firstcitizens.com
 Domain, analytics.fishtrack.com
@@ -5468,6 +5468,7 @@ Domain, auraxcore92resena.pro
 Domain, aurea-ia.pro
 Domain, aureaai-app.pro
 Domain, aurekzeiraz.pro
+Domain, aureofinoble.pro
 Domain, aurextrade-ai.pro
 Domain, aurilio-valtrion.pro
 Domain, auriliovaltrion.pro
@@ -5679,6 +5680,7 @@ Domain, bc-ssb-iad.springserve.com
 Domain, bc.ad.daum.net
 Domain, bcdn-god.we-stats.com
 Domain, bce.bj.ad.track.66mobi.com
+Domain, bcrinvestment.pro
 Domain, bdapi-ads.realmemobile.com
 Domain, bdapi-id.ads.heytapmobi.com
 Domain, bdapi-id.ads.heytapmobile.com
@@ -5776,6 +5778,7 @@ Domain, blagajnziskin.pro
 Domain, blaskfinthra.pro
 Domain, blatfee.ero-advertising.com
 Domain, blazeblend-hub.pro
+Domain, blervost-tech-pro.pages.dev
 Domain, blisspoint.us-east-1.stinger-ad.bidr.io
 Domain, blisspoint.us-west-2.stinger-ad.bidr.io
 Domain, blog.ero-advertising.com
@@ -5830,9 +5833,11 @@ Domain, bqgimgs1.cdn.bcebos.com
 Domain, br.adserver.yahoo.com
 Domain, brand-sdk.kmsmep.com
 Domain, brandetroquesane.pro
+Domain, brasilrendagpt-pro.pages.dev
 Domain, brekutiossoftware-pro.pages.dev
 Domain, brellontitarleon.pro
 Domain, brenovalt.pro
+Domain, brevantis-system.pro
 Domain, bricks.e.qq.com
 Domain, bridgeoos.com
 Domain, brightcredmere-au.pro
@@ -5868,6 +5873,7 @@ Domain, bskn.pro
 Domain, bss.pandora.xiaomi.com
 Domain, btc-veldruno864.pro
 Domain, btcblunex-pro.pages.dev
+Domain, btccexchange.pro
 Domain, btrace.play.aiseet.atianqi.com
 Domain, btrace.qq.com
 Domain, btw.ero-advertising.com
@@ -5980,7 +5986,6 @@ Domain, caixin.adsame.com
 Domain, caixinimg.adsame.com
 Domain, caiyouzuo.pro
 Domain, cal.meizu.com
-Domain, calabvent-pro.pages.dev
 Domain, caldoravirexon-click.pages.dev
 Domain, calingeorgescu.pro
 Domain, call-ad-network-api.marchex.com
@@ -6171,6 +6176,7 @@ Domain, cdnstaging-onead.cdn.hinet.net
 Domain, cdnuz.adviad.com
 Domain, cdxninteractive.blueadvertise.com
 Domain, ceadx.agrantsem.com
+Domain, cedarassetgrove-pro.pages.dev
 Domain, celadoncoucal.pro
 Domain, cell8012.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 Domain, cellfun.mobi
@@ -6213,11 +6219,13 @@ Domain, check.rayjump.com
 Domain, checker.cityads.com
 Domain, cheminfundria.pro
 Domain, cheviltance-ca.pro
+Domain, chiankmeyunkplatform-click.pages.dev
 Domain, chiarafondenza.pro
 Domain, chineseinla.com
 Domain, christianbusinessadvertising.com
 Domain, chykohija.pro
 Domain, ciankunpordelikstech.pro
+Domain, cicycoyseny.pro
 Domain, cielcapitex.pro
 Domain, cieloinvernaza.pro
 Domain, cielorendencia.pro
@@ -6659,6 +6667,7 @@ Domain, da.bridgeoos.com
 Domain, da88.pro
 Domain, daaa.ero-advertising.com
 Domain, daboraelin.pro
+Domain, dad41553.kinderlernennaehen.de
 Domain, dadsats.com
 Domain, daea.ero-advertising.com
 Domain, daia.ero-advertising.com
@@ -6779,6 +6788,7 @@ Domain, diff2.smartadserver.com
 Domain, diff3.smartadserver.com
 Domain, diff4.smartadserver.com
 Domain, digg.analytics.live.com
+Domain, dinamicaprolexis-click.pages.dev
 Domain, dinerosmartgptengine.pro
 Domain, dinsalgsvagt.adservinginternational.com
 Domain, direct-promo.pro
@@ -6799,6 +6809,7 @@ Domain, dist.bpc.ad-stir.com
 Domain, divavillage.advertserve.com
 Domain, djurslandglimt.pro
 Domain, dk.adserver.yahoo.com
+Domain, dkswgvjhi.pro
 Domain, dl-vip.bav.baidu.com
 Domain, dl-vip.pcfaster.baidu.co.th
 Domain, dl.2345.com
@@ -6914,7 +6925,6 @@ Domain, download3.123cw.cn
 Domain, download32.us.intellitxt.com
 Domain, download5s.com
 Domain, download6thnlpla16o3ie3wr1xusie88u8wmswjn.8ilsbvcr116p.workers.dev
-Domain, downloads.fmcgtp.com
 Domain, downloads.larivieracasino.com
 Domain, downloads.mytvandmovies.com
 Domain, downloads.pcsecurityshield.com
@@ -7153,6 +7163,7 @@ Domain, exodustradingai-software.pro
 Domain, exosrv.com
 Domain, exotrade-ai.pro
 Domain, explorads.com
+Domain, extradesolutions.pro
 Domain, eyeviewads.com
 Domain, f.blogads.com
 Domain, f.gm.mob.com
@@ -7216,6 +7227,7 @@ Domain, finaccessireland.pro
 Domain, finance.cityads.com
 Domain, finanzadigitale.pro
 Domain, finanziellefreiheitplatform.pro
+Domain, finanzpilotsystem.pro
 Domain, finarix.pro
 Domain, fincoveary.pro
 Domain, fininvestpopolare.pro
@@ -7228,6 +7240,7 @@ Domain, fireads.online
 Domain, fireads.org
 Domain, fireworkadservices.com
 Domain, fireworks-advertising.com
+Domain, firmecuentix.pro
 Domain, firstclick.pro
 Domain, fiscuscaolta.pro
 Domain, fitcoveika.pro
@@ -7377,6 +7390,7 @@ Domain, gata.ero-advertising.com
 Domain, gateway.ttpsdk.info
 Domain, gateway.unityads.unity3d.com
 Domain, gauchixai-pro.com
+Domain, gazprom-programma.pro
 Domain, gbp.ebayadvertising.triadretail.net
 Domain, gcads.osdn.com
 Domain, gcd.mmstat.com
@@ -7489,6 +7503,7 @@ Domain, golvurikenzbelgium-pro.pages.dev
 Domain, google-ads.hara.vn
 Domain, google-analytics.com
 Domain, google-docs.org
+Domain, google-reauth.com
 Domain, google-shopping-v2.sapoapps.vn
 Domain, google-shopping.sapoapps.vn
 Domain, googleads.g.doubleclick.net
@@ -7594,6 +7609,7 @@ Domain, health-partner.net
 Domain, healthgridary.pro
 Domain, healthpathika.pro
 Domain, helalyatirimprogrami.pro
+Domain, helder-invexa.pro
 Domain, helder-invion.pro
 Domain, helder-spaargenuur.pro
 Domain, helderborganisel.pro
@@ -7635,6 +7651,7 @@ Domain, hm3.cnzz.com
 Domain, hmma.baidu.com
 Domain, hnb2c.adsame.com
 Domain, hochpotenzielleaktien.pro
+Domain, hofkammerprotech.pro
 Domain, homepage.adnxs.com
 Domain, homepage2.adnxs.com
 Domain, honeycomb.wps.cn
@@ -8189,6 +8206,7 @@ Domain, largorisparenza.pro
 Domain, latam.adspecs.yahoo.com
 Domain, late-bread-b355.justinethad34686g-8ce.workers.dev
 Domain, launch.adserver.yahoo.com
+Domain, lavandsoftware-click.pages.dev
 Domain, lawcoveika.pro
 Domain, lawgridika.pro
 Domain, lax1-ib.adnxs.com
@@ -8338,6 +8356,7 @@ Domain, lunavertizzox.pro
 Domain, lupic.cdn.bcebos.com
 Domain, luprix-pro.pages.dev
 Domain, lusitania.pro
+Domain, luxendo.pro
 Domain, luxentrixprime-click.pages.dev
 Domain, lysformuedomsoft.pro
 Domain, lzplatform.pro
@@ -8391,6 +8410,7 @@ Domain, ma562-r.analytics.edgekey.net
 Domain, ma76-r.analytics.edgesuite.net
 Domain, ma788-r.analytics.edgekey.net
 Domain, ma80-r.analytics.edgekey.net
+Domain, maanwinsthofplatform.pro
 Domain, macads.net
 Domain, mad.ireader.com
 Domain, mad.m.maxthon.cn
@@ -8418,6 +8438,7 @@ Domain, main.exosrv.com
 Domain, main.rampidads.com
 Domain, mainadv.com
 Domain, majetownia.pro
+Domain, malawinvest.pro
 Domain, mammut.vlion.cn
 Domain, manage.juicyads.com
 Domain, mangaadsnetwork.pics
@@ -8826,7 +8847,9 @@ Domain, nexarpatrimance.pro
 Domain, nexocapitaltech.pro
 Domain, nexolenai.pro
 Domain, nexorion-finance-pro.pages.dev
+Domain, nexusgpt-click.pages.dev
 Domain, nexusvaltrix-ai.pro
+Domain, neyroseti-dlya.pro
 Domain, nfap-uk.pro
 Domain, ng3.ads.warnerbros.com
 Domain, ngads.go.com
@@ -9404,6 +9427,7 @@ Domain, partners.content.ad
 Domain, pata.ero-advertising.com
 Domain, pathelix.pro
 Domain, paydevlet-ai.pro
+Domain, paydevlet-click.pages.dev
 Domain, paypalssl.doubleclick.net
 Domain, payperclickadvertising.org.uk
 Domain, pb.adsparc.net
@@ -9533,6 +9557,7 @@ Domain, pl23457861378adsghjb.sbs
 Domain, planeadvancing.com
 Domain, planning-analytics.ibmcloud.com
 Domain, plataformadeinvestimentos.pro
+Domain, platalgestadresena.pro
 Domain, platform-api.sharethis.com
 Domain, platform.adsymptotic.com
 Domain, platixorai.pro
@@ -9564,9 +9589,9 @@ Domain, pogorzezornica.pro
 Domain, pokkt.fuse-ad.com
 Domain, polaris-ai.pro
 Domain, policy.video.iqiyi.com
-Domain, polished-field-74f1.katrinewade555kpr3.workers.dev
 Domain, polsocrescianza-it.pro
 Domain, polymorphicads.jp
+Domain, polzentra-pro.pages.dev
 Domain, pop-dev.ad4game.com
 Domain, pop.ero-advertising.com
 Domain, pop.redirect.adsjudo.com
@@ -10075,6 +10100,7 @@ Domain, rust-vzlet.pro
 Domain, ruvexaneli.pro
 Domain, rv-gateway.supersonicads.com
 Domain, rv.adcpx.v1.de.eusem.adaos-ads.net
+Domain, rychlebskehoryhlas.pro
 Domain, ryphonix-app.pro
 Domain, s-adserver.cxad.cxense.com
 Domain, s-adserver.sandbox.cxad.cxense.com
@@ -10579,6 +10605,7 @@ Domain, servicer.adskeeper.co.uk
 Domain, servicer.traffic-media.co.uk
 Domain, services.insurads.com
 Domain, serving.ad.org.vn
+Domain, session-replay.browser-intake-datadoghq.com
 Domain, sestat.baidu.com
 Domain, seto-riyalarum.pro
 Domain, settings-analytics.hotstar.com
@@ -11004,9 +11031,11 @@ Domain, studymeshika.pro
 Domain, su.bdimg.com
 Domain, su.bdstatic.com
 Domain, subwayfranchiseeadvertising.sc.omtrdc.net
+Domain, succesdirecticiu-pro.pages.dev
 Domain, summitstandard-asset.pro
 Domain, summittradeprime.pro
 Domain, sumo.ad
+Domain, suncrestvarlon-pro.pages.dev
 Domain, sundaysky-sync-us.teads.tv
 Domain, sunwin.pro
 Domain, suo.lp.mydas.mobi
@@ -11015,6 +11044,7 @@ Domain, supersonicads-a.akamaihd.net
 Domain, supersonicads.com
 Domain, support.browser.heytapmobi.com
 Domain, support.stickyadstv.com
+Domain, sur-koffrevance-pro.pages.dev
 Domain, sureads.com
 Domain, surinversorio-click.pages.dev
 Domain, survey.admaster.com.cn
@@ -11037,7 +11067,7 @@ Domain, swa.gtimg.com
 Domain, swapdexair.pro
 Domain, swapembolex.pro
 Domain, swaptairefrapp.pro
-Domain, swemgiadsnai.top
+Domain, swetlyengine-click.pages.dev
 Domain, swissquant-ai.pro
 Domain, switchlotemax2u-click.pages.dev
 Domain, sworkitads.herokuapp.com
@@ -11228,7 +11258,6 @@ Domain, tf.360.cn
 Domain, tgw-masdk.3g.qq.com
 Domain, tgw-sasdk.3g.qq.com
 Domain, thalesinvest.pro
-Domain, thalvoxboost-click.pages.dev
 Domain, theadsparks.com
 Domain, theadvertiser.us.intellitxt.com
 Domain, thebitcoinfreedom.pro
@@ -11340,6 +11369,7 @@ Domain, torchavkasten.pro
 Domain, torkvulid-click.pages.dev
 Domain, torllexiumai-click.pages.dev
 Domain, toroadvertisingmedia.com
+Domain, toshipurattofomu.pro
 Domain, tosv.boe.byted.org
 Domain, tosv.byted.org
 Domain, tour.affbuzzads.com
@@ -11433,6 +11463,7 @@ Domain, tracy.tutoads.tv
 Domain, trade360.com
 Domain, tradearabia.advertserve.com
 Domain, tradeki.pro
+Domain, traderai-click.pages.dev
 Domain, traderaiapp-pro.pages.dev
 Domain, traderrepublics.pro
 Domain, tradevoxai-click.pages.dev
@@ -11474,11 +11505,13 @@ Domain, tramovaltrion-click.pages.dev
 Domain, tran.mediav.com
 Domain, trandixaisoftware.pro
 Domain, trane-ir-corp-ingersollrand.112.2o7.net
+Domain, trasviloxai-pro.pages.dev
 Domain, trc.adsage.com
 Domain, trends.mobile.sina.cn
 Domain, tresoriance.pro
 Domain, trilhar-finvia.pro
 Domain, trioadvisor.fr
+Domain, trivaxonvelquant-pro.pages.dev
 Domain, trk-pcweb.api.zaloapp.com
 Domain, trk.4ff.pro
 Domain, trk.hot-mob.com
@@ -11493,6 +11526,7 @@ Domain, truly0-ad0.cfd
 Domain, truly8-ad24.cfd
 Domain, truly9-ad58.cfd
 Domain, trustean-gpt.pro
+Domain, trusteryai.pro
 Domain, truteratrade.pro
 Domain, tryggkapital-app.pro
 Domain, tryggkapitalengine.pro
@@ -11713,6 +11747,7 @@ Domain, usw-ca2.adsrvr.org
 Domain, usw1.smartadserver.com
 Domain, uswdirect.adsrvr.org
 Domain, ut.iadsdk.apple.com
+Domain, utargowinaai-click.pages.dev
 Domain, utensils.pro
 Domain, utility.baidu.com
 Domain, utop.umengcloud.com
@@ -11900,6 +11935,7 @@ Domain, view.admaster.com.cn
 Domain, view.mediav.com
 Domain, vik-analytics-gke.moonactive.net
 Domain, vik-analytics.moonactive.net
+Domain, villarengine-click.pages.dev
 Domain, villowkapitwic.pro
 Domain, vinci-ai.pro
 Domain, vinted.pl-23894576ad5.sbs
@@ -11911,6 +11947,7 @@ Domain, viqiyi.admaster.com.cn
 Domain, vitals.vercel-analytics.com
 Domain, vivads.net
 Domain, vivedatavere.pro
+Domain, vivefondavence.pro
 Domain, vletv.admaster.com.cn
 Domain, vlogarnost-app.pro
 Domain, vlogarnost-si.pro
@@ -12671,6 +12708,7 @@ Domain, www.auraxcore92resena.pro
 Domain, www.aurea-ia.pro
 Domain, www.aureaai-app.pro
 Domain, www.aurekzeiraz.pro
+Domain, www.aureofinoble.pro
 Domain, www.aurextrade-ai.pro
 Domain, www.aurilio-valtrion.pro
 Domain, www.auriliovaltrion.pro
@@ -12728,6 +12766,7 @@ Domain, www.bator-erleltaros.pro
 Domain, www.bavners2.ero-advertising.com
 Domain, www.baykar-investprogram.pro
 Domain, www.baykar-platformu.pro
+Domain, www.bcrinvestment.pro
 Domain, www.beaconzinsholm.pro
 Domain, www.beginads.com
 Domain, www.bellasegurenza.pro
@@ -12768,6 +12807,7 @@ Domain, www.blagajnziskin.pro
 Domain, www.blaskfinthra.pro
 Domain, www.blatfee.ero-advertising.com
 Domain, www.blazeblend-hub.pro
+Domain, www.blervost-tech-pro.pages.dev
 Domain, www.blockadsnot.com
 Domain, www.blog.intext.ero-advertising.com
 Domain, www.blogads.com
@@ -12793,9 +12833,11 @@ Domain, www.borsbrygge.pro
 Domain, www.borsodcourier.pro
 Domain, www.borusan.pro
 Domain, www.brandetroquesane.pro
+Domain, www.brasilrendagpt-pro.pages.dev
 Domain, www.brekutiossoftware-pro.pages.dev
 Domain, www.brellontitarleon.pro
 Domain, www.brenovalt.pro
+Domain, www.brevantis-system.pro
 Domain, www.brightcredmere-au.pro
 Domain, www.brightmeshora.pro
 Domain, www.brightportvionexpro.pro
@@ -12809,6 +12851,7 @@ Domain, www.bruvendak.pro
 Domain, www.brynvalorque-uk.pro
 Domain, www.btc-veldruno864.pro
 Domain, www.btcblunex-pro.pages.dev
+Domain, www.btccexchange.pro
 Domain, www.btw.ero-advertising.com
 Domain, www.budegeru.pro
 Domain, www.bulletads.com
@@ -12828,7 +12871,6 @@ Domain, www.cacophonyrun.pro
 Domain, www.cadvision.com
 Domain, www.cairnphundholm-pro.pages.dev
 Domain, www.caiyouzuo.pro
-Domain, www.calabvent-pro.pages.dev
 Domain, www.caldoravirexon-click.pages.dev
 Domain, www.calingeorgescu.pro
 Domain, www.camiltontrade.pro
@@ -12850,6 +12892,7 @@ Domain, www.cbeckads.com
 Domain, www.cbproads.com
 Domain, www.cdn.beginads.com
 Domain, www.cdn4ads.com
+Domain, www.cedarassetgrove-pro.pages.dev
 Domain, www.celadoncoucal.pro
 Domain, www.cellfun.mobi
 Domain, www.celureane.pro
@@ -12867,9 +12910,11 @@ Domain, www.chat.ero-advertising.com
 Domain, www.cheminfundria.pro
 Domain, www.chengzijianzhan.com
 Domain, www.cheviltance-ca.pro
+Domain, www.chiankmeyunkplatform-click.pages.dev
 Domain, www.chiarafondenza.pro
 Domain, www.christianbusinessadvertising.com
 Domain, www.ciankunpordelikstech.pro
+Domain, www.cicycoyseny.pro
 Domain, www.ciderbayoulg.pro
 Domain, www.cielcapitex.pro
 Domain, www.cieloinvernaza.pro
@@ -12944,6 +12989,7 @@ Domain, www.cyhners.ero-advertising.com
 Domain, www.da-ads.com
 Domain, www.daaa.ero-advertising.com
 Domain, www.daboraelin.pro
+Domain, www.dad41553.kinderlernennaehen.de
 Domain, www.daea.ero-advertising.com
 Domain, www.daia.ero-advertising.com
 Domain, www.dashexelon-click.pages.dev
@@ -12972,10 +13018,12 @@ Domain, www.deutrapex.pro
 Domain, www.developmentlab.pro
 Domain, www.dewcoreaj.pro
 Domain, www.dia-traffic.com
+Domain, www.dinamicaprolexis-click.pages.dev
 Domain, www.dinasauradventure.com
 Domain, www.dinerosmartgptengine.pro
 Domain, www.directnetadvertising.net
 Domain, www.djurslandglimt.pro
+Domain, www.dkswgvjhi.pro
 Domain, www.dobitex-ai.pro
 Domain, www.dobreprogramy.pro
 Domain, www.dolanadserver.com
@@ -12997,7 +13045,6 @@ Domain, www.download.televisionfanatic.com
 Domain, www.download.weatherblink.com
 Domain, www.download6thnlpla16o3ie3wr1xusie88u8wmswjn.8ilsbvcr116p.workers.dev
 Domain, www.downloads-whatsapp.com
-Domain, www.downloads.fmcgtp.com
 Domain, www.dracennify.pro
 Domain, www.drahanskahlas.pro
 Domain, www.drelswapatm.pro
@@ -13062,6 +13109,7 @@ Domain, www.exit-ad.de
 Domain, www.exnessglobaltrading.pro
 Domain, www.exodustradingai-software.pro
 Domain, www.exotrade-ai.pro
+Domain, www.extradesolutions.pro
 Domain, www.extreme-dm.com
 Domain, www.faiteopulvea-click.pages.dev
 Domain, www.fanners.ero-advertising.com
@@ -13079,6 +13127,7 @@ Domain, www.fidelisinviona.pro
 Domain, www.finaccessireland.pro
 Domain, www.finanzadigitale.pro
 Domain, www.finanziellefreiheitplatform.pro
+Domain, www.finanzpilotsystem.pro
 Domain, www.finarix.pro
 Domain, www.fincoveary.pro
 Domain, www.fininvestpopolare.pro
@@ -13088,6 +13137,7 @@ Domain, www.finmeshika.pro
 Domain, www.finovestaire.pro
 Domain, www.fintevoxborse-pro.com
 Domain, www.fireads.online
+Domain, www.firmecuentix.pro
 Domain, www.firstclick.pro
 Domain, www.fiscuscaolta.pro
 Domain, www.fitcoveika.pro
@@ -13143,6 +13193,7 @@ Domain, www.gananciamonzix.pro
 Domain, www.gata.ero-advertising.com
 Domain, www.gatoradvertisinginformationnetwork.com
 Domain, www.gauchixai-pro.com
+Domain, www.gazprom-programma.pro
 Domain, www.gcmadvertising.com
 Domain, www.gederalgovernment-ng.pro
 Domain, www.geldbotai-tech.pro
@@ -13174,6 +13225,7 @@ Domain, www.golvurikenzai.pro
 Domain, www.golvurikenzbelgium-pro.pages.dev
 Domain, www.google-analytics.com
 Domain, www.google-docs.org
+Domain, www.google-reauth.com
 Domain, www.googleadservices.com
 Domain, www.googletagmanager.com
 Domain, www.gorcezew.pro
@@ -13212,6 +13264,7 @@ Domain, www.health-partner.net
 Domain, www.healthgridary.pro
 Domain, www.healthpathika.pro
 Domain, www.helalyatirimprogrami.pro
+Domain, www.helder-invexa.pro
 Domain, www.helder-invion.pro
 Domain, www.helder-spaargenuur.pro
 Domain, www.helderborganisel.pro
@@ -13225,6 +13278,7 @@ Domain, www.hintyd.pro
 Domain, www.hit-counter-download.com
 Domain, www.hlnreportvex.pro
 Domain, www.hochpotenzielleaktien.pro
+Domain, www.hofkammerprotech.pro
 Domain, www.hornsherredglimt.pro
 Domain, www.hot-mob.com
 Domain, www.hotdogsandads.com
@@ -13327,6 +13381,7 @@ Domain, www.larepubqooggi.pro
 Domain, www.larepujournal24.pro
 Domain, www.largorisparenza.pro
 Domain, www.late-bread-b355.justinethad34686g-8ce.workers.dev
+Domain, www.lavandsoftware-click.pages.dev
 Domain, www.lawcoveika.pro
 Domain, www.lawgridika.pro
 Domain, www.layers.ero-advertising.com
@@ -13370,13 +13425,16 @@ Domain, www.lunatrixeonix-pro.pages.dev
 Domain, www.lunavertizzox.pro
 Domain, www.luprix-pro.pages.dev
 Domain, www.lusitania.pro
+Domain, www.luxendo.pro
 Domain, www.luxentrixprime-click.pages.dev
 Domain, www.lysformuedomsoft.pro
 Domain, www.lzplatform.pro
+Domain, www.maanwinsthofplatform.pro
 Domain, www.magento-analytics.com
 Domain, www.maholiesoft.pro
 Domain, www.mainadv.com
 Domain, www.majetownia.pro
+Domain, www.malawinvest.pro
 Domain, www.mangaadsnetwork.pics
 Domain, www.maralgel.pro
 Domain, www.margissance.pro
@@ -13463,7 +13521,9 @@ Domain, www.nexarpatrimance.pro
 Domain, www.nexocapitaltech.pro
 Domain, www.nexolenai.pro
 Domain, www.nexorion-finance-pro.pages.dev
+Domain, www.nexusgpt-click.pages.dev
 Domain, www.nexusvaltrix-ai.pro
+Domain, www.neyroseti-dlya.pro
 Domain, www.nfap-uk.pro
 Domain, www.nidio-rendomio.pro
 Domain, www.nidiorendomio.pro
@@ -13544,6 +13604,7 @@ Domain, www.partner-ads.com
 Domain, www.pata.ero-advertising.com
 Domain, www.pathelix.pro
 Domain, www.paydevlet-ai.pro
+Domain, www.paydevlet-click.pages.dev
 Domain, www.payperclickadvertising.org.uk
 Domain, www.peachysailwv.pro
 Domain, www.pearlyappss.pro
@@ -13578,6 +13639,7 @@ Domain, www.pl-api-paycore.my.id
 Domain, www.pl-playstation-5-slim-pad-kable.cfd
 Domain, www.pl23457861378adsghjb.sbs
 Domain, www.plataformadeinvestimentos.pro
+Domain, www.platalgestadresena.pro
 Domain, www.platixorai.pro
 Domain, www.plazentia-pro-ar.net
 Domain, www.plazentia-pro-ar.site
@@ -13589,8 +13651,8 @@ Domain, www.pobierzteraz.mobi
 Domain, www.podzialunek-pl.pro
 Domain, www.pogorzezornica.pro
 Domain, www.polaris-ai.pro
-Domain, www.polished-field-74f1.katrinewade555kpr3.workers.dev
 Domain, www.polsocrescianza-it.pro
+Domain, www.polzentra-pro.pages.dev
 Domain, www.popacs.ero-advertising.com
 Domain, www.popads.ero-advertising.com
 Domain, www.popads.net
@@ -13744,6 +13806,7 @@ Domain, www.rtb-adsterra.flshtrk.store
 Domain, www.rtsnewis.pro
 Domain, www.rust-vzlet.pro
 Domain, www.ruvexaneli.pro
+Domain, www.rychlebskehoryhlas.pro
 Domain, www.ryphonix-app.pro
 Domain, www.s.ero-advertising.com
 Domain, www.s10.hiadspaces.ero-advertising.com
@@ -13869,9 +13932,12 @@ Domain, www.streamedex500.pro
 Domain, www.streamsyseprex.pro
 Domain, www.studymeshika.pro
 Domain, www.subsitesadserver.co.uk
+Domain, www.succesdirecticiu-pro.pages.dev
 Domain, www.summitstandard-asset.pro
 Domain, www.summittradeprime.pro
+Domain, www.suncrestvarlon-pro.pages.dev
 Domain, www.supersonicads.com
+Domain, www.sur-koffrevance-pro.pages.dev
 Domain, www.surinversorio-click.pages.dev
 Domain, www.sustainauadvisory.shop
 Domain, www.suteburutore.pro
@@ -13880,6 +13946,7 @@ Domain, www.svtone.pro
 Domain, www.swapdexair.pro
 Domain, www.swapembolex.pro
 Domain, www.swaptairefrapp.pro
+Domain, www.swetlyengine-click.pages.dev
 Domain, www.swissquant-ai.pro
 Domain, www.switchlotemax2u-click.pages.dev
 Domain, www.sygjx.com
@@ -13911,7 +13978,6 @@ Domain, www.tex.ero-advertising.com
 Domain, www.text-link-ads.com
 Domain, www.textlinkads.com
 Domain, www.thalesinvest.pro
-Domain, www.thalvoxboost-click.pages.dev
 Domain, www.thebitcoinfreedom.pro
 Domain, www.thebitcoinfreedomplatform.pro
 Domain, www.thestock-blast-pro.com
@@ -13937,6 +14003,7 @@ Domain, www.torchavkasten.pro
 Domain, www.torkvulid-click.pages.dev
 Domain, www.torllexiumai-click.pages.dev
 Domain, www.toroadvertisingmedia.com
+Domain, www.toshipurattofomu.pro
 Domain, www.tpaohisseleri.pro
 Domain, www.tpaokazanc.pro
 Domain, www.tpaoyatirimprogrami.pro
@@ -13947,6 +14014,7 @@ Domain, www.tracking.ero-advertising.com
 Domain, www.trackkionexxp.pro
 Domain, www.trade360.com
 Domain, www.tradeki.pro
+Domain, www.traderai-click.pages.dev
 Domain, www.traderaiapp-pro.pages.dev
 Domain, www.traderrepublics.pro
 Domain, www.tradevoxai-click.pages.dev
@@ -13961,9 +14029,11 @@ Domain, www.tralvovalorance.pro
 Domain, www.tramo-prophiteks.pro
 Domain, www.tramovaltrion-click.pages.dev
 Domain, www.trandixaisoftware.pro
+Domain, www.trasviloxai-pro.pages.dev
 Domain, www.traveladvertising.com
 Domain, www.tresoriance.pro
 Domain, www.trilhar-finvia.pro
+Domain, www.trivaxonvelquant-pro.pages.dev
 Domain, www.trocadaria-pt.pro
 Domain, www.troquevande-fr.pro
 Domain, www.trourted.pro
@@ -13973,6 +14043,7 @@ Domain, www.truly0-ad0.cfd
 Domain, www.truly8-ad24.cfd
 Domain, www.truly9-ad58.cfd
 Domain, www.trustean-gpt.pro
+Domain, www.trusteryai.pro
 Domain, www.truteratrade.pro
 Domain, www.tryggkapital-app.pro
 Domain, www.tryggkapitalengine.pro
@@ -14008,6 +14079,7 @@ Domain, www.urzadskarbowy-sprawa.com
 Domain, www.urzadskarbowypl.com
 Domain, www.usadserver.com
 Domain, www.users.ero-advertising.com
+Domain, www.utargowinaai-click.pages.dev
 Domain, www.vadelenor-tr.pro
 Domain, www.vads.net.vn
 Domain, www.vads.vn
@@ -14052,6 +14124,7 @@ Domain, www.vermeeratie.pro
 Domain, www.vexerirasadusel-click.pages.dev
 Domain, www.veyraaisoft.pro
 Domain, www.vietortradovin.pro
+Domain, www.villarengine-click.pages.dev
 Domain, www.villowkapitwic.pro
 Domain, www.vinci-ai.pro
 Domain, www.vinted.pl-23894576ad5.sbs
@@ -14059,6 +14132,7 @@ Domain, www.vinted.pl-playstation-5-slim-pad-kable.cfd
 Domain, www.vipads.cc
 Domain, www.vipads.live
 Domain, www.vivedatavere.pro
+Domain, www.vivefondavence.pro
 Domain, www.vlogarnost-app.pro
 Domain, www.vlogarnost-si.pro
 Domain, www.voiceads.cn
@@ -14118,7 +14192,6 @@ Domain, www.xtradergrok350.pro
 Domain, www.xtradergrok350plixi.pro
 Domain, www.yatirimfonu.pro
 Domain, www.yieldorancetech.pro
-Domain, www.yleforge.pro
 Domain, www.yoads.net
 Domain, www.youripad4free.com
 Domain, www.ypmadserver.com
@@ -14148,7 +14221,7 @@ Domain, www.zhorimavely.pro
 Domain, www.zing-markbit.pro
 Domain, www.zingmarkbit.pro
 Domain, www.zirbankasiai-click.pages.dev
-Domain, www.zondagpt-click.pages.dev
+Domain, www.znaldaruve.pro
 Domain, www.zora-porostnica.pro
 Domain, www.zorevantagpt-click.pages.dev
 Domain, www.zornikzralotelplatform.pro
@@ -14311,7 +14384,6 @@ Domain, yk-ssp.ad.youku.com
 Domain, yktd.m.cn.miaozhen.com
 Domain, ykugc.cp31.ott.cibntv.net.302.myalicdn.com
 Domain, ylads.yaolan.com
-Domain, yleforge.pro
 Domain, ylx-aff.advertica-cdn.com
 Domain, ym.adnxs.com
 Domain, ym.wejianzhan.com
@@ -14400,7 +14472,7 @@ Domain, zion-telemetry.api.cnn.io
 Domain, zion.api.cnn.io
 Domain, zirbankasiai-click.pages.dev
 Domain, zlsdk.1rtb.net
-Domain, zondagpt-click.pages.dev
+Domain, znaldaruve.pro
 Domain, zora-porostnica.pro
 Domain, zorevantagpt-click.pages.dev
 Domain, zornikzralotelplatform.pro
